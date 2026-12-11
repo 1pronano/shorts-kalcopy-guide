@@ -1353,10 +1353,10 @@ footer {
   }
 
   function safeStorageGet(key) {
-    try { return localStorage.getItem(key); } catch (e) { return null; }
+    try { return window.localStorage.getItem(key); } catch (err) { console.warn("localStorage read skipped:", err); return null; }
   }
   function safeStorageSet(key, val) {
-    try { localStorage.setItem(key, val); } catch (e) {}
+    try { window.localStorage.setItem(key, val); } catch (err) { console.warn("localStorage write skipped:", err); }
   }
 
   function copyText(text, okMsg) {
