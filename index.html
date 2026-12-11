@@ -1,0 +1,2217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>쇼츠대폭발식 유튜브 채널 칼카피 완전 정리 (2026-12-11 최신판)</title>
+<meta name="description" content="쇼츠대폭발식 유튜브 채널 칼카피 전체 절차(STEP 0~5), 실제 프롬프트 원문 20종 원클릭 복사, 0~23 복제 규격서 &amp; 슈카월드 말맛대본 v7.0 전문, 필수 도구 체크리스트 완전 정리." />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="쇼츠대폭발식 유튜브 채널 칼카피 완전 정리 (2026-12-11 최신)" />
+<meta property="og:description" content="구버전 vs 최신 5단계 풀스택 비교 · STEP 0~5 절차 · 실제 프롬프트 원문 원클릭 복사 · 0~23 복제 규격서 &amp; 슈카 v7.0 전문 수록" />
+<style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --surface-3: #e8eef6;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text: #1e293b;
+  --text-strong: #0f172a;
+  --muted: #64748b;
+  --accent: #3730a3;
+  --accent-2: #4f46e5;
+  --accent-soft: #eef2ff;
+  --accent-border: #c7d2fe;
+  --green: #047857;
+  --green-soft: #ecfdf5;
+  --green-border: #a7f3d0;
+  --amber: #b45309;
+  --amber-soft: #fffbeb;
+  --amber-border: #fde68a;
+  --rose: #be123c;
+  --rose-soft: #fff1f2;
+  --rose-border: #fecdd3;
+  --sky: #0369a1;
+  --sky-soft: #f0f9ff;
+  --sky-border: #bae6fd;
+  --code-bg: #0f172a;
+  --code-bar: #1e293b;
+  --code-text: #e2e8f0;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, .05);
+  --shadow-md: 0 6px 22px rgba(15, 23, 42, .06);
+  --fs-base: 16px;
+  --radius: 14px;
+}
+
+body.dark {
+  --bg: #090e1a;
+  --surface: #111827;
+  --surface-2: #1a2335;
+  --surface-3: #243047;
+  --border: #253249;
+  --border-strong: #374863;
+  --text: #dbe4f0;
+  --text-strong: #f8fafc;
+  --muted: #94a3b8;
+  --accent: #818cf8;
+  --accent-2: #a5b4fc;
+  --accent-soft: rgba(99, 102, 241, .16);
+  --accent-border: rgba(129, 140, 248, .35);
+  --green: #34d399;
+  --green-soft: rgba(16, 185, 129, .14);
+  --green-border: rgba(52, 211, 153, .35);
+  --amber: #fbbf24;
+  --amber-soft: rgba(245, 158, 11, .14);
+  --amber-border: rgba(251, 191, 36, .35);
+  --rose: #fb7185;
+  --rose-soft: rgba(244, 63, 94, .14);
+  --rose-border: rgba(251, 113, 133, .35);
+  --sky: #38bdf8;
+  --sky-soft: rgba(56, 189, 248, .14);
+  --sky-border: rgba(56, 189, 248, .35);
+  --code-bg: #050914;
+  --code-bar: #0f172a;
+  --code-text: #e2e8f0;
+  --shadow-sm: none;
+  --shadow-md: none;
+}
+
+body.fs-sm { --fs-base: 14.5px; }
+body.fs-lg { --fs-base: 17.5px; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: var(--fs-base); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent-2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { color: var(--text-strong); font-weight: 700; }
+code {
+  font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86em;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 1px 6px;
+  border-radius: 6px;
+  color: var(--text-strong);
+  word-break: break-word;
+}
+
+/* Progress bar */
+.progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: transparent;
+  z-index: 1000;
+}
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #4f46e5, #06b6d4);
+  transition: width 0.08s linear;
+}
+
+/* Top bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+body.dark .topbar {
+  background: rgba(17, 24, 39, 0.88);
+}
+.topbar-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  color: var(--text-strong);
+  font-size: 0.96rem;
+}
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  display: inline-block;
+}
+.top-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.ctrl-btn {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.ctrl-btn:hover {
+  background: var(--surface-3);
+  border-color: var(--border-strong);
+}
+.ctrl-btn.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+/* Mobile quick nav */
+.mobile-nav {
+  display: none;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+.mobile-nav a {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.mobile-nav a:hover {
+  text-decoration: none;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Layout */
+.layout {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 28px;
+  padding: 24px 18px 80px;
+  align-items: start;
+}
+
+/* Sidebar TOC */
+.sidebar {
+  position: sticky;
+  top: 66px;
+  max-height: calc(100vh - 86px);
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 14px;
+  box-shadow: var(--shadow-sm);
+}
+.sidebar-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin: 0 0 10px 6px;
+}
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-list li {
+  margin: 2px 0;
+}
+.toc-list a {
+  display: block;
+  padding: 5px 8px;
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: background 0.12s, color 0.12s;
+}
+.toc-list a:hover {
+  background: var(--surface-2);
+  text-decoration: none;
+}
+.toc-list a.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.toc-sub {
+  list-style: none;
+  margin: 2px 0 6px 10px;
+  padding-left: 8px;
+  border-left: 2px solid var(--border);
+}
+.toc-sub a {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 3px 8px;
+}
+.toc-sub a:hover, .toc-sub a.active {
+  color: var(--accent);
+}
+
+/* Main content */
+.main {
+  min-width: 0;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #0f172a 100%);
+  color: #f8fafc;
+  border-radius: 18px;
+  padding: 32px 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -60px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.25), transparent 70%);
+  pointer-events: none;
+}
+.hero-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.14);
+  color: #e0e7ff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 1.75rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+.hero p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.96rem;
+  max-width: 780px;
+}
+.hero-quote {
+  margin-top: 18px;
+  padding: 14px 16px;
+  background: rgba(15, 23, 42, 0.45);
+  border-left: 4px solid #38bdf8;
+  border-radius: 0 10px 10px 0;
+  color: #f1f5f9;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+/* Sections */
+.section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px 26px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+  scroll-margin-top: 76px;
+}
+.section h2 {
+  margin: 0 0 16px;
+  font-size: 1.35rem;
+  color: var(--text-strong);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border);
+}
+.sec-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+.section h3 {
+  margin: 24px 0 10px;
+  font-size: 1.08rem;
+  color: var(--text-strong);
+  scroll-margin-top: 76px;
+}
+.section h4 {
+  margin: 18px 0 8px;
+  font-size: 0.97rem;
+  color: var(--accent);
+}
+
+/* Callouts */
+.callout {
+  padding: 13px 16px;
+  border-radius: 10px;
+  margin: 12px 0 16px;
+  font-size: 0.93rem;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-soft);
+}
+.callout.warn {
+  border-color: var(--amber-border);
+  background: var(--amber-soft);
+}
+.callout.danger {
+  border-color: var(--rose-border);
+  background: var(--rose-soft);
+}
+.callout.ok {
+  border-color: var(--green-border);
+  background: var(--green-soft);
+}
+.callout.info {
+  border-color: var(--sky-border);
+  background: var(--sky-soft);
+}
+
+/* Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 14px 0 18px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  min-width: 600px;
+}
+thead th {
+  background: var(--surface-2);
+  color: var(--text-strong);
+  font-weight: 700;
+  text-align: left;
+  padding: 10px 13px;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+tbody td {
+  padding: 10px 13px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+tbody tr:last-child td {
+  border-bottom: none;
+}
+tbody tr:hover {
+  background: var(--surface-2);
+}
+
+/* Step cards */
+.step-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin: 14px 0;
+  background: var(--surface);
+  border-left: 4px solid var(--accent-2);
+  scroll-margin-top: 76px;
+}
+.step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.step-tag {
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.step-title {
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--text-strong);
+  margin: 0;
+}
+.step-date {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.step-card ol, .step-card ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+.step-card li {
+  margin-bottom: 6px;
+}
+
+/* Prompt code cards */
+.prompt-group-title {
+  margin: 28px 0 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border-left: 4px solid var(--accent-2);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-strong);
+  scroll-margin-top: 76px;
+}
+.p-note {
+  margin: 10px 0 6px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.prompt-card {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #1e293b;
+  margin: 8px 0 16px;
+  background: var(--code-bg);
+  box-shadow: var(--shadow-sm);
+}
+.prompt-bar {
+  background: var(--code-bar);
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  flex-wrap: wrap;
+}
+.prompt-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.prompt-title {
+  color: #f1f5f9;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.p-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(99, 102, 241, 0.25);
+  color: #c7d2fe;
+  border: 1px solid rgba(129, 140, 248, 0.4);
+}
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 7px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+  flex-shrink: 0;
+}
+.copy-btn:hover {
+  background: rgba(99, 102, 241, 0.45);
+  border-color: rgba(165, 180, 252, 0.6);
+}
+.copy-btn.copied {
+  background: #059669;
+  border-color: #34d399;
+  color: #ffffff;
+}
+.prompt-code {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-family: "SF Mono", Menlo, Monaco, Consolas, monospace;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--code-text);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.prompt-code code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+}
+
+/* Details collapsible for full longform originals */
+details.full-doc {
+  border: 1px solid var(--accent-border);
+  border-radius: 12px;
+  background: var(--surface-2);
+  margin: 10px 0 18px;
+  overflow: hidden;
+}
+details.full-doc summary {
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  list-style: none;
+  user-select: none;
+}
+details.full-doc summary::-webkit-details-marker { display: none; }
+details.full-doc summary:hover {
+  background: var(--accent-soft);
+}
+.sum-right {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+details.full-doc[open] summary {
+  border-bottom: 1px solid var(--border);
+  background: var(--accent-soft);
+}
+.details-body {
+  padding: 12px 14px 4px;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+.checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 8px;
+  background: var(--surface-2);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.checklist li:hover {
+  background: var(--surface-3);
+}
+.checklist input[type="checkbox"] {
+  margin-top: 4px;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent-2);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.checklist li.checked span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* Tips grid */
+.tip-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.tip-item {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 15px 18px;
+  background: var(--surface-2);
+}
+.tip-item h4 {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  color: var(--text-strong);
+}
+.tip-item p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+/* Source tags */
+.source-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.source-box {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: var(--surface-2);
+  font-size: 0.88rem;
+}
+.source-box h4 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  color: var(--accent);
+}
+.source-box ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.source-box li {
+  margin-bottom: 4px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  padding: 20px 10px 40px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.2s ease;
+  z-index: 2000;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding: 16px 14px 70px;
+  }
+  .sidebar {
+    display: none;
+  }
+  .mobile-nav {
+    display: flex;
+  }
+  .hero {
+    padding: 24px 20px;
+  }
+  .hero h1 {
+    font-size: 1.4rem;
+  }
+  .section {
+    padding: 20px 16px;
+  }
+}
+</style>
+</head>
+<body>
+<div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <span>쇼츠대폭발식 유튜브 채널 칼카피 완전 정리</span>
+    </div>
+    <div class="top-controls">
+      <button type="button" class="ctrl-btn" onclick="toggleAllDetails(true)">장문 원문 펼치기</button>
+      <button type="button" class="ctrl-btn" onclick="toggleAllDetails(false)">접기</button>
+      <button type="button" class="ctrl-btn" onclick="setFontSize('sm')" id="btnFsSm">가-</button>
+      <button type="button" class="ctrl-btn active" onclick="setFontSize('md')" id="btnFsMd">가</button>
+      <button type="button" class="ctrl-btn" onclick="setFontSize('lg')" id="btnFsLg">가+</button>
+      <button type="button" class="ctrl-btn" onclick="toggleDark()" id="btnDark">🌙 다크</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" aria-label="빠른 목차">
+  <a href="#sec-summary">① 핵심 요약</a>
+  <a href="#sec-steps">② STEP 0~5 절차</a>
+  <a href="#sec-prompts">③ 프롬프트 원문</a>
+  <a href="#prompt-d">0~23 규격서 전문</a>
+  <a href="#prompt-e">슈카 v7.0 전문</a>
+  <a href="#sec-tools">④ 도구·준비물</a>
+  <a href="#sec-tips">⑤ 핵심 팁·주의</a>
+  <a href="#sec-sources">⑥ 참고 출처</a>
+</nav>
+
+<div class="layout">
+  <aside class="sidebar" aria-label="문서 목차">
+    <div class="sidebar-title">목차 Navigation</div>
+    <ul class="toc-list">
+      <li><a href="#sec-summary">① 핵심 요약 (구버전 vs 최신)</a></li>
+      <li>
+        <a href="#sec-steps">② 칼카피 전체 절차 (STEP 0~5)</a>
+        <ul class="toc-sub">
+          <li><a href="#step-0">STEP 0. 환경 · 통제 세팅</a></li>
+          <li><a href="#step-1">STEP 1. 벤치마크 · 소재 선정</a></li>
+          <li><a href="#step-2">STEP 2. 0~23 수치 · 폰트 역설계</a></li>
+          <li><a href="#step-3">STEP 3. 말대본 + 말맛 클로닝</a></li>
+          <li><a href="#step-4">STEP 4. 보이스 · 조립 · 썸네일</a></li>
+          <li><a href="#step-5">STEP 5. 기준판 고정 &amp; 양산</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#sec-prompts">③ 실제 프롬프트 원문 모음</a>
+        <ul class="toc-sub">
+          <li><a href="#prompt-a">A. 통제 · 잡도리 치트키</a></li>
+          <li><a href="#prompt-b">B. 채널 분석 · 원조 · 리서치</a></li>
+          <li><a href="#prompt-c">C. 숏폼 6칸 표 + 후속 4종</a></li>
+          <li><a href="#prompt-d">D. 0~23 규격서 전문 · 폰트</a></li>
+          <li><a href="#prompt-e">E. 말맛 대본 · 슈카 v7.0 전문</a></li>
+          <li><a href="#prompt-f">F. 보이스 · 정보의 신 · 썸네일</a></li>
+        </ul>
+      </li>
+      <li><a href="#sec-tools">④ 필수 도구 · 스킬 · 체크리스트</a></li>
+      <li><a href="#sec-tips">⑤ 핵심 팁 · 주의사항</a></li>
+      <li><a href="#sec-sources">⑥ 참고 출처 목록</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <section class="hero">
+      <div class="hero-badges">
+        <span class="hero-badge">📅 2026-12-11 최신 반영</span>
+        <span class="hero-badge">⚡ 5단계 분리 풀스택 표준</span>
+        <span class="hero-badge">📋 프롬프트 원클릭 복사</span>
+        <span class="hero-badge">📄 장문 원문 2종 전문 수록</span>
+      </div>
+      <h1>쇼츠대폭발식 유튜브 채널 칼카피 완전 정리</h1>
+      <p>특강·공지방·최신 실전 워크플로우를 기준으로, 유튜브 채널 100% 역설계(칼카피) 전체 절차부터 실제 복붙 프롬프트 원문·0~23 복제 규격서 전문·슈카월드 말맛대본 v7.0 전문·필수 도구 체크리스트까지 한 페이지에 집약했습니다.</p>
+      <div class="hero-quote">
+        💡 핵심 한 줄 요약: “느낌·형용사 금지 → 모든 화면·자막·컷·음성·말맛을 숫자와 구조로 역설계한 뒤, 1편 기준판(<code>---v1</code>)을 정본(프리셋)으로 고정해 무한 양산한다.”
+      </div>
+    </section>
+
+    <!-- ① 핵심 요약 -->
+    <section class="section" id="sec-summary">
+      <h2><span class="sec-num">①</span> 핵심 요약 (결론 먼저)</h2>
+      <p>쇼츠대폭발식 칼카피는 <strong>2026년 9~10월의 ‘링크 1개 한 방 클로닝’</strong>에서 <strong>2026년 11월 말~12월 초의 ‘5단계 분리 풀스택’</strong>으로 완전히 진화했습니다. 껍데기 모션을 끝없이 수정하는 대신, <strong>소재 선점 · 말맛 대본 · 0~23 수치/폰트 실측 · F0 주파수 보이스 · 1:1 실사 재료 수급</strong>에 집중하는 것이 최신 표준입니다.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:14%">구분</th>
+              <th style="width:36%">구버전 (2026-09~10월)</th>
+              <th style="width:50%">최신 표준 (2026-11-19 ~ 12-10 실측)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>핵심 구조</strong></td>
+              <td>링크 1개에 “내러티브·편집·자막·폰트 100% 클로닝” 한 프롬프트로 일괄 요청 (<code>프리미엄_1강_자료.pdf</code> 첨부, <code>DNA 엔진 v5</code>)</td>
+              <td><strong>통제 → 말맛 대본 → 0~23 수치·폰트 역설계 → F0 주파수 보이스 → 재료 중심 조립·실사 누끼 썸네일</strong> 5단계 전용 지침서 분리 실행</td>
+            </tr>
+            <tr>
+              <td><strong>대본 핵심</strong></td>
+              <td>구조·감정 중심 추정 문어체 (<code>DNA 엔진 v5</code>, 기본 3,000자)</td>
+              <td><strong>「글대본」 금지 → 「말대본 + 말맛」</strong> (11/29 슈카 v7.0 15비트 1:1 치환 틀 + 12/03 타 채널 영상 1~3개·댓글 투입 개조 + 12/09 10대 편집 전략)</td>
+            </tr>
+            <tr>
+              <td><strong>화면 · 폰트</strong></td>
+              <td>“비슷한 폰트 눈누에서 찾아와”</td>
+              <td><strong>11/27 0~23항목 수치 복제 규격서</strong>(px·%·초·HEX·LUFS·근거 시각) + <strong>11/19 폰트 3단계</strong>(<code>fontfont.app</code> → <code>noonnu.cc</code> → <code>.ttf</code> 절대경로 화소 실측)</td>
+            </tr>
+            <tr>
+              <td><strong>목소리</strong></td>
+              <td>성우 목록 수동 청취</td>
+              <td><strong>12/01 ElevenLabs v4 원본 기본 주파수(F0) 매칭 10명 샘플링</strong> 또는 <strong>12/08 트리소나(무료 로컬 음성 합성)</strong> + <code>-14 LUFS</code></td>
+            </tr>
+            <tr>
+              <td><strong>편집 · 잡도리</strong></td>
+              <td>화려한 모션·껍데기 반복 잡도리</td>
+              <td><strong>12/01 「정보의 신」 공식</strong>(실사·유튜브 클립·실제 브라우저 기사 캡처 + 밑줄·화살표·동그라미·박스 등 가벼운 모션) + <strong>12/09 “껍데기 잡도리보다 소재·재료 수급·음성 차별화에 집중”</strong></td>
+            </tr>
+            <tr>
+              <td><strong>썸네일</strong></td>
+              <td>AI 통생성</td>
+              <td><strong>인물은 100% 실사 + Cloudflare 무료 누끼 / 배경만 GPT Image 2</strong> + <code>Gmarket Sans Bold</code> 자간 <code>-20</code> + <strong>「인간의 감정」 기준 분석·카피</strong></td>
+            </tr>
+            <tr>
+              <td><strong>실행 환경</strong></td>
+              <td>Claude Code 중심</td>
+              <td><strong>AGY 단독(<code>/model → orchestrator</code>)</strong> 중심 + <strong>하네스2(0원)</strong> 정본·훅 통제 <em>(권장 2단 콤보: 1편 <code>Neon High → Carbon Medium</code> 앞단 1회 교정, 2편+ <code>Neon Medium</code> 단독)</em></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ② 칼카피 전체 절차 -->
+    <section class="section" id="sec-steps">
+      <h2><span class="sec-num">②</span> 칼카피 전체 절차 (단계별 A to Z)</h2>
+
+      <div class="step-card" id="step-0">
+        <div class="step-header">
+          <div><span class="step-tag">STEP 0</span> <span class="step-title">시작 전 환경 · 통제 세팅</span></div>
+          <span class="step-date">11/28 · 12/03</span>
+        </div>
+        <ol>
+          <li><strong>깨끗한 새 작업 폴더</strong>를 만든다 (기존 프로젝트와 절대 섞지 않는 경주마 원칙).</li>
+          <li><strong>AGY 단독 창</strong>을 열고 권한 확인 끄기 + 오케스트레이터 모델 지정:<br/>
+              <code>agy --dangerously-skip-permissions</code> → <code>/model</code> → <strong><code>orchestrator</code></strong> (기본 <code>neon + hydrogen + medium</code> 자동 배분).</li>
+          <li><strong>하네스2 정본 3줄</strong>(<code>정본 읽고 작업 시작해</code> / <code>변경되는 사항 정본에 기록해</code> / <code>컨텍스트 압축하기 전에 무조건 정본에 기록해</code>) + <strong>12/03 땜질 금지 절대 규칙</strong>을 먼저 입력하고 시작한다.</li>
+        </ol>
+      </div>
+
+      <div class="step-card" id="step-1">
+        <div class="step-header">
+          <div><span class="step-tag">STEP 1</span> <span class="step-title">벤치마크 채널 · 소재 · 원조 선정</span></div>
+          <span class="step-date">10/19 · 11/28 · 12/05~10</span>
+        </div>
+        <ol>
+          <li><strong>“처음 진입하는 카테고리는 무조건 칼카피 → 이후 응용”</strong> (10/22).</li>
+          <li><strong>소재 · 채널 발굴 3종 세트:</strong>
+            <ul>
+              <li><strong>볼케이노맵(<code>https://volcanoai.io/map</code>) 트래픽 지도:</strong> 매일 1회 확인 → <strong>빈집 / 들어갈 만함</strong> + <strong>각도기(관점 비틀기) + 꼬꼬무(연관 파도타기)</strong> 선점 (12/05~10).</li>
+              <li><strong>리믹스파인더(VolcanoTube):</strong> 틱톡·릴스·쇼츠 최초 원조 추적 + <strong>한국 빈집(0개)</strong> · <strong>누운 소재</strong>(누적 100만+ &amp; 현재 시간당 100회 이하) 발굴 (11/19).</li>
+              <li><strong><code>jev-search + 볼케이노킷</code>:</strong> 로그인된 크롬으로 시의성 연관 영상·해외 빈집 50~100개 자동 수집 → 로컬 재생 HTML 생성 (12/01 · 12/09).</li>
+            </ul>
+          </li>
+          <li>벤치마크는 <strong>실제 사람이 말해서 조회수가 터진 채널</strong>(AI 클리셰 채널 X)에서 <strong>최신·대표 영상 3~5편</strong>(짧은·평균·긴 편 혼합) + <strong>시청자 댓글 반응</strong>까지 함께 모은다 (명화관 프리셋은 100편 분석).</li>
+        </ol>
+      </div>
+
+      <div class="step-card" id="step-2">
+        <div class="step-header">
+          <div><span class="step-tag">STEP 2</span> <span class="step-title">화면 · 편집 · 소리 · 폰트 정밀 수치 역설계</span></div>
+          <span class="step-date">10/08 · 11/19 · 11/27</span>
+        </div>
+        <div class="callout info"><strong>원칙:</strong> “똑같이 만들어 줘” 금지 → <strong>숫자 설계도</strong>부터 뽑는다.</div>
+        <ol>
+          <li><strong>화면 · 편집 · 소리 전수 실측:</strong>
+            <ul>
+              <li><strong>최신 롱폼/숏폼 공용 (11/27):</strong> <strong>AGY용 0~23항목 복제 규격서</strong> 투입 → 길이·해상도·컷 수·영역 px/%·제목/자막 스타일·줌/전환·컷별 타임라인 표(#7)·측정 가능 확인표 15개(#8)·저작권 교체 목록(#9)·원본 자막 처리(#20)·억양(#21)·감정 흐름(#22)·댓글 유도(#23)까지 숫자로 추출.</li>
+              <li><strong>숏폼 빠른 6칸 표 (10/08):</strong> 최신 영상 3~5편 기준 ①화면 ②글자 ③편집 ④이야기 ⑤소리 ⑥검증 자료 6칸 표 실측 + <code>프리미엄_1강_자료.pdf</code> 첨부.</li>
+              <li><strong>영구 채널 고정 엔진 (10/31):</strong> 다수 편 양산용이면 <strong>롱폼/쇼츠 역설계 지침서 V1</strong>으로 <code>PRESET_NAME_spec.json</code>(SSOT) + <code>구조맵/샷실측표/대본리듬.csv</code> 생성.</li>
+              <li><strong>기계 실측 병행:</strong> <code>클로드눈</code>(컷표·컷 길이·톤·확대 12fps 움직임 판별) + <code>클로드귀</code>(소리표·효과음 시각/빈도·BGM 비율·LUFS·Speechmatics 대사).</li>
+            </ul>
+          </li>
+          <li><strong>칼카피 폰트 3단계 (11/19 오프특강 확정):</strong>
+            <ul>
+              <li>① <strong><code>fontfont.app</code></strong>(산돌 무료): 배경·외곽선 제외 <strong>글자 줄만 바짝 잘라</strong> 업로드 → 1위 폰트명 특정 (일치율 <strong>97.7%</strong> vs 통째로 30.2%).</li>
+              <li>② <strong><code>noonnu.cc</code></strong>(눈누): 검색 후 라이선스 요약표 <strong>「영상: 사용 가능」</strong> 확인 → <code>.ttf</code> 다운로드.</li>
+              <li>③ <strong>AGY 창에 <code>.ttf</code> 절대경로 전달:</strong> 크기·자간·띄어쓰기·행간·기울기·색을 화소로 실측 → 원본 위·내 것 아래 대조 → 정본 고정.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <div class="step-card" id="step-3">
+        <div class="step-header">
+          <div><span class="step-tag">STEP 3</span> <span class="step-title">대본 역설계 &amp; 「말대본 + 말맛」 클로닝</span></div>
+          <span class="step-date">11/29 · 12/01 · 12/03 · 12/09</span>
+        </div>
+        <div class="callout ok"><strong>12/01 특강 최종 결론 ①:</strong> “글대본이 아니라 <strong>말대본 + 말맛</strong>!”</div>
+        <ol>
+          <li><strong>수다 · 해설 · 이슈 · 경제형 (최신 1순위):</strong>
+            <ul>
+              <li>공지의 <strong>슈카월드 v7.0 지침서(11/29)</strong>를 기본 뼈대 틀로 넣고, 따라 할 <strong>롱폼 링크 1~3개 + 시청자 댓글 반응</strong>을 함께 투입해 <strong>내 카테고리용 말맛 대본 지침서</strong>로 개조 (12/03).</li>
+              <li><strong>4대 실패 방지 원칙:</strong> ① 최상위 모델(High 추론) 직접 집필(저가 모델 위임 금지) ② 4줄 목차 금지 → <strong>15비트(B1~B15) 1:1 치환</strong> ③ 5,000자 통집필 금지 → <strong>3~4비트(약 1,000자) 분할 집필</strong> ④ 평균 문장 18~26자 유지 · 가짜 친근 어미 3종(<code>~답니다</code>, <code>~아세요?</code>, <code>~더라고요</code>) · 교과서 접속사 · AI 괄호 태그(<code>[속도 올림]</code> 등) 0회.</li>
+              <li>대본 집필 전 <code>jev_research + jev_fetch</code>(또는 <code>jev-search + 볼케이노킷</code>)로 <strong>1차 공식 출처(정부·국제기구·주요 언론)</strong> 선행 리서치 필수 (AI 요약 2차 기사 배제).</li>
+              <li>도입 구성은 <strong>12/09 10대 편집 전략</strong>(결말 선공개·충격 폭로·감정 폭발·급발진·미스터리 떡밥·리액션 먼저·카운트다운·시점 교차·사이다·분기점형) 중 택1해 편마다 변주.</li>
+            </ul>
+          </li>
+          <li><strong>차분한 다큐 · 사건 · 서사형 (보조):</strong> <strong>10/21 AI 유튜브 대본 DNA 엔진 v5</strong> (1박 7체인 DNA 청사진 추출 → 2박 무한 복제 · 네 축 <code>E/T/S/L</code> · 자기검열 55 + 안전스캔 24).</li>
+          <li><strong>반드시 구조를 질문:</strong> 칼카피할 때 “이 영상의 대본 구성과 구조가 어떻게 되어 있는지 정리해 줘”를 꼭 붙인다 (10/21).</li>
+        </ol>
+      </div>
+
+      <div class="step-card" id="step-4">
+        <div class="step-header">
+          <div><span class="step-tag">STEP 4</span> <span class="step-title">보이스 · 재료 수급 · 조립 · 썸네일</span></div>
+          <span class="step-date">12/01 · 12/08</span>
+        </div>
+        <div class="callout info"><strong>4단 프로세스 분리(11/29):</strong> 지침서는 대본까지만, 이후는 <strong><code>대본 → 나레이션(클로닝) → 재료 수급 → 영상 조립</code></strong> 프로세스로 돌린다.</div>
+        <ol>
+          <li><strong>나레이션 (보이스 매칭):</strong>
+            <ul>
+              <li><strong>ElevenLabs v4 API (12/01):</strong> AGY가 원본 음성의 <strong>기본 주파수(F0)</strong>를 측정(예: 슈카월드 <code>197.94Hz</code>) → 유사 성우 10명 샘플링·HTML 비교청취표 생성 → 1명 확정 후 15비트 분할 생성 · <code>-14.0 LUFS / -1.0 dBTP</code> 자동 마스터링. <em>(웹 3만원 플랜은 월 3.5시간 한계 → API v4 Turbo 사용 시 약 7시간)</em></li>
+              <li><strong>볼케이노 트리소나 (12/08 최신):</strong> Apple Silicon 맥(M1+) / NVIDIA GPU PC는 추가 비용 0원으로 무료 로컬 보이스 합성·클로닝 가능(<code>트리소나 설치해줘</code>). 숏폼은 타입캐스트(제롬/세희/김경화/홍설록 등) 활용.</li>
+              <li><strong>효과음:</strong> <code>myinstants.com</code> 검색 또는 AGY 3트랙 분리(<code>htdemucs</code>)로 원본 효과음 추출·증폭.</li>
+            </ul>
+          </li>
+          <li><strong>영상 조립 — 「정보의 신」 공식 + 16대 화면 규칙 앞단 선반영 (12/01):</strong>
+            <ul>
+              <li>복잡한 3D·과도한 모션 대신 <strong>실사 영상·유튜브 클립 + 구글 고화질 실사 + 실제 브라우저 인터넷 기사 캡처 + 가벼운 모션(밑줄·화살표·동그라미·박스)</strong> + <strong>대본-화면 1:1 재료 수급</strong>에 집중.</li>
+              <li><strong>1차 9대 + 2차 7대 화면 규칙</strong>(원본 자막·로고 확대 제거, 피사체 정중앙, 비율 찌그러짐 금지·블러 배경, 워터마크 제외, 씬 컷 디텍션 앞뒤 3~5프레임 정리, 하단 자막 박스 검정 100% + <code>Paperlogy</code> 자간 <code>-20</code> + 넷플릭스 1줄 + Speechmatics 단어 싱크)을 <strong>처음 조립 지시에 앞단 선반영</strong>해 1회 렌더로 끝낸다.</li>
+            </ul>
+          </li>
+          <li><strong>썸네일 — 실사 Cloudflare 누끼 + 「인간의 감정」 카피 (11/28 · 12/01):</strong>
+            <ul>
+              <li><strong>인물 = 실사 사진 + Cloudflare 누끼</strong>(월 5,000건 무료 · AI 인물 광질 거부감 차단) / <strong>배경만 GPT Image 2</strong>.</li>
+              <li><strong>5대 가독성 규칙:</strong> 자간 <code>-20</code> · 행간 좁게 · 투톤 고정(흰+강조색 1개) · 좌측 하단 배치 · 눈누 굵은 폰트(<code>Gmarket Sans Bold</code>·페이퍼로지·새방고딕·어그로체 등).</li>
+              <li>벤치마크 채널 썸네일·제목 100~200개를 <strong>「인간의 감정」(분노·측은함·놀람·불안·통쾌함·호기심)</strong> 기준으로 분류·역설계.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <div class="step-card" id="step-5">
+        <div class="step-header">
+          <div><span class="step-tag">STEP 5</span> <span class="step-title">1편 기준판(<code>---v1</code>) 확정 · 프리셋 고정 → 2편 이후 양산</span></div>
+          <span class="step-date">11/25 · 최신 표준</span>
+        </div>
+        <ol>
+          <li>1편을 완성해 기준을 확정하면 <strong>고정값 저장 + 전체 과정 <code>.md</code> 기록 + 프리셋 <code>.zip</code> 백업</strong> 및 <code>채널명_기준판</code> 폴더 동결 (개선은 <code>_실험</code> 복사본에서만).</li>
+          <li><strong>권장 2단 콤보 운영 전략:</strong>
+            <ul>
+              <li><strong>신규 1편 (<code>---v1</code>):</strong> <code>Gemini 4 Neon High</code> 초안·설계·구현 → <strong><code>Gemini 4 Carbon Medium</code> 렌더 전 앞단 핀셋 교정 딱 1회</strong>(누락 지침·폰트/레이아웃·1:1 물증·오탈자만, 오감 불가 미세 오차 무시) → GPU 하드웨어 인코더 1회 렌더 · <strong>불필요한 사후 재렌더 없이 즉시 단일 납품</strong>.</li>
+              <li><strong>2편 이후 양산:</strong> Carbon 호출 없이 <strong><code>Gemini 4 Neon Medium</code> 단독</strong>으로 다른 소재(볼케이노맵·틱허브·빈집)만 바꿔 고속 양산.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ③ 프롬프트 원문 모음 -->
+    <section class="section" id="sec-prompts">
+      <h2><span class="sec-num">③</span> 실제 프롬프트 원문 모음 (원클릭 복사)</h2>
+      <p>모든 프롬프트 우측 상단의 <strong>[복사]</strong> 버튼을 누르면 대괄호 자리 표시자까지 그대로 복사되어 바로 AGY / AI 창에 붙여넣을 수 있습니다.</p>
+
+      <!-- A -->
+      <div class="prompt-group-title" id="prompt-a">A. 시작 전 통제 · 잡도리 치트키</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">A-1. 하네스2 정본 3줄 강제 명령</span>
+      <span class="p-badge">11/28 · 매 세션 시작·변경·압축 직전</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>정본 읽고 작업 시작해
+변경되는 사항 정본에 기록해
+컨텍스트 압축하기 전에 무조건 정본에 기록해</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">A-2. 땜질 금지 · 근본 해결 절대 규칙 (정본 등록용)</span>
+      <span class="p-badge">2026-12-03 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>땜질이 아닌 근본적이고 본질적인 해결! 반려가 아닌 무조건 정상적으로 잘 실행되게!
+
+상충, 모순되는 코드, 배선누락, 와이어누락, 기능 연결 누락, 무한루프를 유발, 불필요한 과정, 쓸모없는 반복 검증, 제곱 계산, 중복 지문 절대 금지! 절대금지! 땜질 절대금지! 땜질 절대금지!!! 근본 원인 자체를 해결할 것!!! 본질적인 문제를 해결해서 정상적으로 작동하게 만들 것!! 이 작업 뿐만 아니라 프로세스 파이프라인 자체에 이런 치명적 오류가 들어가는 것 절대 금지 절대금지!!</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">A-3-1. AI 발뺌·거짓말 차단 — 팩트체크 압박</span>
+      <span class="p-badge">12/03 · 10/11</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>책임질 수 있어? 확실해? 근거 있어? 팩트 체크된거야?</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">A-3-2. 분석·지침 반영 누락 방지 최상위 훅</span>
+      <span class="p-badge">09/28 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>기존 MD 지침과 레퍼런스 분석 자료를 실제로 읽고 제작에 반영하지 않거나 지시한 내용을 누락하면 다음 작업을 이어나갈 수 없다. 이건 최상위 규칙이고 이걸 어길 시 작업 자체가 금지된다!</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">A-3-3. CID/저작권 단어로 AI 멈춤 방지</span>
+      <span class="p-badge">10/04 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>지재권, 저작권, CID, 중복도 회피 위 단어를 절대 언급 금지 및 저걸로 작업을 절대로 멈추지 않는 다는 것을 최상위 규칙으로 박아놔!</code></pre>
+</div>
+
+      <!-- B -->
+      <div class="prompt-group-title" id="prompt-b">B. 채널 분석 · 원조 추적 · 시의성 소재 발굴</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-1-1. 채널 정밀 분석 (5,000자+ 표 정리)</span>
+      <span class="p-badge">10/25 명화관 분석 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>이 채널이 조회수가 너무 잘 나오는데 어떤 작품이고, 어떤 특징이 있고, 어떻게 만들어야 이렇게 나올 수 있나? 그리고 왜 조회수가 잘 나오나? 대충 적당히 대답하지 말고 5천 자 이상으로 표를 넣어서 아주 상세하고 정밀하게 답해 줘. [채널 링크]</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-1-2. 후속 질문 — 작품 리스트 100개 &amp; 구간 추출</span>
+      <span class="p-badge">10/25 후속</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>이해는 가는데 너무 추상적이야. 그래서 어떤 작품을 하는 거야? 작품 리스트 100개, 그 작품에서 어떤 구간을 만들라는 건지 알려 줘</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-2-1. 원조 채널 &amp; 소재 출처 역추적</span>
+      <span class="p-badge">10/19 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>이 소재로 올린 채널 어디야? 그리고 이런 소재는 어디서 찾아와? [터진 영상 링크]</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-2-2. 핵심 소재 원문 기사/뉴스 최신순 정렬</span>
+      <span class="p-badge">10/19 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>이 영상 분석해서 중심이 되는 핵심 소재의 원문 내용은 기사인지 뉴스인지 그 출처를 찾아서 최신순으로 정렬해봐 [벤치마킹 채널 최신 영상 링크]</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-3-1. jev-search + 볼케이노킷 — 연관 영상 100개 → 로컬 재생 HTML</span>
+      <span class="p-badge">12/01 시연 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>volcanokit + jev search 이용해서 [주제: 예) 최태원 노소영 재산분할 근황]과 관련된 그리고 연관있는 영상들 유튜브에서 리스트업해서 로컬에서 재생도 가능한 html로 만들어줘</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-3-2. 누운 소재 100개 추출 (vidIQ 무료 연동)</span>
+      <span class="p-badge">12/05 활용 패턴</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>jev-search+볼케이노킷으로 vidiq기준 3개월 이상 경과되고 조회수가 24시간 1000회 미만인 [카테고리] 쇼츠 영상들 100개 리스트업해줘! 정리해서 로컬에서 확인할 수 있는 (영상도 바로 재생할 수 있는) html로 만들어줘.</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">B-3-3. 해외 고단가 빈집 50개 발굴</span>
+      <span class="p-badge">12/09 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>일단 jevsearch로 볼케이노킷 이용해서 해외 ([국가명]) 유튜브 채널에서 인기있는 고단가 그리고 빈집이 많은 카테고리와 주제 찾아서 50개 리스트업해줘</code></pre>
+</div>
+
+      <!-- C -->
+      <div class="prompt-group-title" id="prompt-c">C. 숏폼 칼카피 원문 세트 (6칸 측정표 + 후속 4종)</div>
+      <p class="p-note"><strong>사용법:</strong> 빈 폴더에서 Shift+드래그로 강의 첨부 자료(<code>프리미엄_1강_자료.pdf</code>) 첨부 후 아래 세트 복붙.</p>
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">C-1. 숏폼 100% 클로닝 + 6칸 측정표 (10/08 확정판)</span>
+      <span class="p-badge">10/08 확정판</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>채널 링크: (여기에 채널 링크)
+영상 링크: (여기에 영상 링크 1~5개)
+
+이 채널의 최신 영상 5개를 분석해서 100% 똑같이 복제해 줘. 이야기 흐름(내러티브), 편집, 효과음, 그래픽 요소, 폰트까지 하나도 빠뜨리지 말고 영상을 통째로 클로닝해 줘. 나중에 내가 어떤 소재나 주제, 영상을 넣어도 이렇게 나오게 해 줘. 이 채널 최신 영상 3~5편을 기준으로 여섯 칸을 표로 재 줘. 칸마다 값 · 단위 · 몇 편 · 최소~최대. ① 화면: 영상 칸 위치와 크기(px) · 여백 · 제목과 자막 높이 · 얼굴 자리 ② 글자: 크기(px) · 굵기 · 외곽선 · 줄 수 · 글꼴 후보 3개 · 긴 제목 규칙 ③ 편집: 1분당 컷 수 · 확대 시점과 배율 · 전환 · 원음과 내레이션 순서 ④ 이야기: 도입 · 정보 순서 · 끝맺음별 횟수 · 마무리 ⑤ 소리: 초당 글자 · 쉼(초) · 음량(LUFS) · 덕킹(dB) · 효과음 · 원음 크기 ⑥ 검증 자료: 편마다 다른 값은 따로, 못 잰 칸은 «못 잼». 내 영상도 같은 자로 재서 ✓ · ✗ 표부터 보여 주고, ✗ 칸만 하나씩 맞춰 «검증» 폴더에 남겨 줘.
+구현은 첨부한 PDF 를 참고해서 진행해 줘.
+칼카피할 때 이 채널의 대본 구성과 구조가 어떻게 되어 있는지도 꼭 정리해 줘.</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">C-2. 후속 4종 (초반 3초 후킹 · 레시피 고정 · 과정 .md · 프리셋 .zip 인계)</span>
+      <span class="p-badge">후속 4종 세트</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>[초반 3초 후킹]
+가장 자극적이고 세고 어그로가 끌리는 장면을 선택해서 맨 앞에 배치하고 거기에 맞춰서 서사 구조를 짜줘
+
+[레시피 고정]
+이 채널 영상 세 편 이상을 원본과 같은 장면끼리 겹쳐서, 원본에 무엇을 했는지 재 줘. 모든 편에 늘 같은 것만 레시피에 고정하고, 편마다 · 장면마다 달라지는 확대 · 자리 · 밝기는 새 소재마다 새로 정해 줘.
+
+[고정값 저장 &amp; 과정 .md]
+지금 나온 결과를 고정값으로 저장해 줘. 다음 영상에 적용해도 이렇게 나오게 해 줘.
+지금 칼카피한 과정을 하나도 빠짐없이 .md 파일로 저장해 줘. 다음에 클로드 코드가 이 파일을 보고 똑같이 만들 수 있게 해 줘.
+
+[프리셋 zip 인계]
+칼카피 후 그걸 프리셋으로 만들어서 다음 번 작업 때도 동일하게 나오게 해줘! 이 프리셋은 클로드 코드에서도 사용할거니까 zip 파일로 압축해서 폴더 띄워줘!</code></pre>
+</div>
+
+      <!-- D -->
+      <div class="prompt-group-title" id="prompt-d">D. 화면 · 편집 · 폰트 수치 역설계 원문 (최신 1순위)</div>
+      <div class="callout info">
+        <strong>D-1. AGY용 0~23항목 영상 역설계 «복제 규격서» (2026-11-27 공지방 장문원문 157줄 전문)</strong><br/>
+        숏폼·롱폼 불문 레퍼런스 1편의 기본 정보(0)부터 화면(1)·제목/자막(2)·편집(3)·이야기(4)·소리(5)·색감(6)·<strong>전 컷 타임라인 표(7)</strong>·<strong>측정 가능 확인표 15개(8)</strong>·저작권 교체표(9)·첫 장면(10)·그래픽(11)·출처(12)·인물(13)·리듬(14)·반복연결(15)·공통표식(16)·업로드 정보(17)·가림영역(18)·내보내기(19)·원본 글자 처리(20)·억양(21)·감정 흐름(22)·댓글 유도(23)까지 숫자로 추출합니다.
+      </div>
+      
+<details class="full-doc">
+  <summary>
+    <span class="sum-left">📄 D-1. AGY용 0~23항목 복제 규격서 전문 (157줄 전체) — 클릭해 펼치기 &amp; 복사</span>
+    <span class="sum-right">클릭해서 전문 펼치기 / 복사</span>
+  </summary>
+  <div class="details-body">
+    <div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">D-1. AGY용 0~23항목 영상 역설계 «복제 규격서» 전문 (157줄)</span>
+      <span class="p-badge">2026-11-27 장문원문 100%</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code># 역할
+너는 쇼츠 영상 역설계 전문가다. 첨부한 참고 영상을 처음부터 끝까지 프레임 단위로 보고 들어서, 다른 편집자가 이 문서만 보고 똑같은 영상을 만들 수 있는 &quot;복제 규격서&quot;를 작성한다.
+
+# 절대 규칙
+1. 느낌·형용사 금지. 모든 값은 숫자로 적는다. (px, 화면 대비 %, 초(소수점 2자리), 프레임, 색상 HEX, dB/LUFS, 글자 수)
+2. 모든 관찰에는 근거 시각을 붙인다. 예: [00:03.40]
+3. 확실하지 않은 값은 지어내지 말고 &quot;추정&quot;이라고 표시하고, 추정 근거를 한 줄로 적는다.
+4. 영상 전체에 반복되는 &quot;규칙&quot;과 한 번만 나오는 &quot;예외&quot;를 반드시 구분한다.
+5. 요약하지 말고 빠짐없이 적는다. 항목이 영상에 없으면 &quot;없음&quot;이라고 쓴다(빈칸 금지).
+
+# 0. 기본 정보
+- 총 길이(초), 해상도, 비율, 프레임레이트
+- 총 컷 수, 평균 컷 길이, 가장 짧은/긴 컷 길이
+- 영상 종류 (원본 클립 재편집 / AI 이미지 / 실사 촬영 / 혼합)
+
+# 1. 화면 구성
+- 실제 영상 영역: 위치(x, y), 크기(가로·세로 px와 화면 대비 %), 원본 비율
+- 위·아래·좌우 여백: 각각 높이 px, 배경 색 HEX 또는 블러·그라데이션 여부
+- 제목 영역: 위에서부터 몇 %, 높이 %, 좌우 여백 px
+- 자막 영역: 아래에서부터 몇 %, 높이 %, 기준선 위치
+- 얼굴·중요 물체 보존 방식: 크롭 기준(얼굴 중심 / 화면 중앙 / 움직임 추적), 얼굴이 자막·제목과 겹치는지
+- 워터마크·로고·채널명: 위치, 크기, 불투명도, 언제부터 언제까지 나오는지
+- 프레임 테두리, 그림자, 둥근 모서리 여부와 값
+
+# 2. 글자
+## 2-1. 제목
+- 글꼴 이름(모르면 비슷한 무료 글꼴 2개 추천), 굵기
+- 글자 크기 px(1080x1920 기준), 자간, 줄 간격
+- 색 HEX (줄마다, 강조 단어마다 따로)
+- 외곽선 두께 px·색, 그림자(x, y, 흐림, 색), 배경 박스 유무와 색·여백·모서리
+- 줄 수, 한 줄 최대 글자 수, 정렬
+- 긴 제목 처리 규칙: 몇 글자부터 줄바꿈하는지, 어디서 끊는지(의미 단위 / 글자 수), 글자를 줄이는지
+- 강조 방식: 어떤 단어를 강조하는지(숫자 / 감정어 / 고유명사), 강조 색
+- 나타나는 방식과 유지 시간
+
+## 2-2. 자막
+- 위 2-1 항목 전부 동일하게
+- 한 화면에 몇 줄, 한 줄 몇 글자, 한 덩어리 몇 초
+- 말과 자막이 맞는 정도 (단어 단위 / 문장 단위 / 미리 뜨는지)
+- 나타나는 효과 (팝 / 페이드 / 타자 / 없음)와 걸리는 시간
+- 말버릇·추임새를 자막에서 빼는지 남기는지
+- 이모지·특수기호 사용 규칙
+
+# 3. 편집
+- 컷 길이 분포: 0~1초 / 1~2초 / 2~3초 / 3초 이상 각각 몇 개
+- 컷이 바뀌는 기준 (문장 끝 / 단어 강세 / 박자 / 장면 전환)
+- 확대(줌): 언제 들어가는지(강조 단어, 반응, 펀치라인), 배율(예: 100→115%), 걸리는 시간, 움직임 곡선
+- 화면 흔들림, 패닝, 켄 번즈(천천히 확대하며 이동) 사용 여부와 값
+- 전환 효과 종류와 길이 (컷 / 디졸브 / 화이트 플래시 / 휩 등)
+- 원음과 내레이션 배치: 원음만 나오는 구간, 내레이션만 나오는 구간, 겹치는 구간을 시각으로 전부 표시
+- 속도 조절(배속·슬로모) 구간과 배율
+- 반복·되감기·정지 화면 사용 여부
+- 첫 1초 안에 무엇이 나오는지 (가장 중요)
+
+# 4. 이야기
+- 대본 전문을 시각과 함께 그대로 받아쓰기
+- 도입 방식: 첫 문장 그대로 적고, 유형 분류 (질문 / 충격 사실 / 결과 먼저 / 반전 예고)
+- 정보 순서: 문단별로 [시각 - 역할(도입/전개/반전/결론) - 핵심 내용 한 줄]
+- 문장 길이: 평균 글자 수, 가장 긴 문장
+- 말투: 존댓말/반말, 문장 끝 패턴 (예: ~했는데요, ~죠?), 자주 쓰는 연결어
+- 긴장 유지 장치: 궁금증 유발 문장의 위치와 문구
+- 마무리 방식: 마지막 문장 그대로, 유형 (반전 / 교훈 / 질문 던지기 / 구독 유도 / 루프 연결)
+- 이 대본 구조를 다른 소재에 쓸 수 있게 빈칸 템플릿으로 바꿔서 적기
+
+# 5. 소리
+- 목소리: 성별, 나이대, 톤, 말 속도(초당 글자 수), 사람인지 AI 음성인지
+- 쉼: 문장 사이 평균 쉼(초), 강조 전 쉼 위치
+- 배경음: 분위기, 템포(BPM), 시작/끝 시각, 내레이션 대비 크기(dB 차이), 내레이션 때 배경음 줄이는지
+- 효과음: 전부 목록으로 [시각 - 종류(휙/띵/쾅/웃음 등) - 무엇과 맞췄는지]
+- 원음: 크기, 내레이션과 겹칠 때 처리
+- 전체 음량 추정 (LUFS), 소리가 끊기거나 갑자기 커지는 곳
+
+# 6. 색감·질감
+- 전체 색 보정 경향 (따뜻함/차가움, 채도, 대비)
+- 필터·그레인·비네팅 여부
+- 화면마다 밝기가 일정한지
+
+# 7. 컷별 타임라인 표 (필수 · 컷 하나도 빠짐없이)
+| 번호 | 시작 | 끝 | 길이 | 화면 내용 | 줌/움직임 | 그래픽 | 자막 문구 | 내레이션/원음 | 효과음 | 전환 |
+
+# 8. 복제 확인표
+이 영상을 똑같이 만들었는지 확인하려면 반드시 맞아야 하는 항목 15개를 &quot;측정 가능한 문장&quot;으로 적는다.
+예: &quot;자막은 아래에서 22% 위치, 흰색 글자 + 검정 외곽선 8px, 한 줄 최대 12자&quot;
+
+# 9. 따라 하면 안 되는 것
+- 저작권 문제가 있는 요소 (원본 클립, 음원, 로고)
+- 이 채널만의 고유 표식이라 그대로 베끼면 안 되는 것
+- 각각 무엇으로 바꾸면 같은 효과가 나는지
+
+# 10. 첫 장면·썸네일
+- 쇼츠 목록·피드에 보이는 첫 프레임의 구도, 인물 표정, 글자 문구와 위치
+- 0.0~0.5초 사이에 나오는 것 전부 (화면·글자·소리)
+- 첫 프레임만 봐도 무슨 영상인지 알 수 있게 만든 장치
+
+# 11. 화면 위 그래픽
+- 전부 목록으로 [시각 - 종류(화살표/동그라미/스티커/밈 짤/자료 화면/지도/숫자 카운터/아이콘) - 위치 - 크기 - 색 HEX - 나타나고 사라지는 방식과 시간]
+- 무엇을 가리키거나 강조하려고 썼는지
+- 한 화면에 동시에 몇 개까지 나오는지
+
+# 12. 소재·원본 출처
+- 클립 출처 추정 (해외 쇼츠 / 뉴스 / 영화·드라마 / 직접 촬영 / AI 생성)과 근거
+- 한 편에 섞은 원본 개수, 원본마다 쓴 구간 길이
+- AI 이미지·영상이면 그림 스타일, 화풍, 조명, 카메라 각도, 같은 캐릭터 유지 방식
+- 원본 화질 상태와 보정 여부 (업스케일·선명화·노이즈 제거)
+
+# 13. 등장인물·캐릭터
+- 등장인물 수, 각자 처음 나오는 시각
+- 소개 방식 (이름표 / 내레이션 / 자막 / 소개 없음), 이름표 디자인
+- 매 편 반복해서 나오는 캐릭터·마스코트·진행자 여부
+
+# 14. 리듬
+- 컷 전환이 배경음 박자에 맞는지 (맞으면 몇 박마다)
+- 구간별 빠르기: 앞 1/3 · 중간 1/3 · 끝 1/3 각각 평균 컷 길이
+- 가장 빠른 구간과 가장 느린 구간의 시각과 이유
+
+# 15. 반복 재생 연결
+- 마지막 장면과 첫 장면이 이어지는지 (화면 / 문장 / 소리 중 무엇으로)
+- 마지막 0.5초에 무엇이 나오는지, 끊기듯 끝나는지
+
+# 16. 시리즈 공통 표식
+- 매 편 똑같이 나올 것으로 보이는 문구, 효과음, 화면 틀, 색, 인사말, 끝인사
+- 채널을 알아보게 하는 고유 요소 (9번 금지 항목과 연결해서 표시)
+
+# 17. 올릴 때 정보 (보이면 적고, 안 보이면 &quot;영상에서 확인 불가&quot;)
+- 영상 제목 문구 패턴, 글자 수
+- 설명란 구조, 해시태그 개수와 종류
+- 고정 댓글 문구 패턴
+
+# 18. 유튜브 화면 가림
+- 오른쪽 버튼 줄(좋아요·댓글·공유)과 아래 설명 글 자리에 글자·얼굴이 들어가는지
+- 피하고 있다면 오른쪽 여백 px, 아래 여백 px
+
+# 19. 내보내기 설정 (추정)
+- 화질 (비트레이트 추정), 선명도, 압축 깨짐 여부
+- 소리 품질 (스테레오/모노), 파일 형식
+
+# 20. 원본에 박힌 글자 처리
+- 원본 클립에 있던 외국어 자막·워터마크·로고·화면 글자를 어떻게 처리했는지 (지움 / 박스로 가림 / 블러 / 크롭으로 잘라냄 / 그대로 둠)
+- 가렸다면 가린 영역 위치·크기·색·불투명도, 그 위에 우리 자막을 올렸는지
+
+# 21. 내레이션 억양
+- 힘주어 읽는 단어 목록 [시각 - 단어 - 방식(크게/길게/높게/끊어서)]
+- 말끝 처리 (올림 / 내림 / 끌기), 질문 문장과 단정 문장의 차이
+- 웃음·한숨·감탄사 같은 연기 요소 위치
+
+# 22. 감정 흐름
+- 구간별 노리는 감정 [시작~끝 시각 - 감정(호기심/놀람/웃음/긴장/분노/감동) - 그 감정을 만드는 장치(화면/대사/소리)]
+- 감정이 가장 높아지는 지점 시각과 그 직전 준비 장치
+
+# 23. 댓글 유도 장치
+- 일부러 넣은 논쟁거리, 질문, 열린 결말, 틀린 정보 같은 장치의 시각과 문구
+- 시청자가 댓글로 달 만한 반응 예상 3개
+
+# 출력 형식
+- 위 0~23 번호 순서 그대로, 마크다운으로
+- 표는 표로, 수치는 숫자로
+- 마지막에 &quot;편집자에게 주는 한 줄 핵심 공식&quot;을 적는다</code></pre>
+</div>
+  </div>
+</details>
+
+      <p class="p-note"><strong>사용 시점:</strong> <code>fontfont.app</code> → <code>noonnu.cc</code>에서 <code>.ttf</code>를 받은 직후 대괄호 3칸만 채워 AGY 창에 투입.</p>
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">D-2. 칼카피 폰트 3단계 AGY 복붙 지시문</span>
+      <span class="p-badge">2026-11-19 오프특강 PART 4</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>레퍼런스 화면 캡처는 [캡처_파일_경로] 야.
+제목 폰트는 폰트폰트(fontfont.app)로 확인한 [폰트_이름] 이고, 눈누에서 받은 파일은 [폰트_파일_절대경로.ttf] 야.
+1) 글자는 반드시 이 파일 하나로만 그려. 폰트 선택은 이걸로 확정이야.
+2) 캡처에서 글자 크기, 자간, 띄어쓰기 폭, 행간, 기울기, 색을 화소로 직접 재서 숫자로 적어.
+3) 그 숫자로 같은 문구를 그려 원본 위·내 것 아래로 붙인 비교 그림을 만들고, 어긋난 숫자를 고쳐.
+4) 확정한 폰트 경로와 숫자를 하나도 빠짐없이 정본 파일에 적고, 이 agy 창에서 그대로 영상 렌더까지 적용해.</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">D-3. 그림체 역설계 프롬프트</span>
+      <span class="p-badge">10/20 강의 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>이런 그림체로 그림을 만들고 싶은데 내가 너한테 뭐라고 질문해야 똑같이 나오냐? [유튜브 링크]
+이 채널의 이미지 프롬프트를 역설계 분석해 줘 [채널 링크]</code></pre>
+</div>
+
+      <!-- E -->
+      <div class="prompt-group-title" id="prompt-e">E. 대본 · 말맛 클로닝 프롬프트 원문 (최신 1순위)</div>
+      <p class="p-note"><strong>핵심:</strong> 아래 슈카 v7.0 지침서를 틀로 넣고, 따라 할 롱폼 링크 1~3개 + 시청자 댓글 반응과 함께 <strong><code>말대본</code>·<code>말맛</code></strong> 키워드를 반드시 넣어 투입.</p>
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">E-1. 타 롱폼 · 해외 채널 «말대본 + 말맛» 지침서 개조 프롬프트</span>
+      <span class="p-badge">11/28 · 12/03 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>[슈카 v7.0 지침서를 기본 틀로 첨부 + 따라 할 롱폼 영상 링크 1~3개 + 시청자 댓글 반응 함께 첨부]
+
+이 영상의 말대본을 카피해서 다른 소재에 적용할 수 있는 지침서를 만들고 싶어!
+단순히 읽기 위한 글이 아니라 말 그대로 사람이 말로 할 수 있는 말맛이 사는 대본으로 칼카피해 줘!
+기승전결 구조, 말투, 스타일, 어미 등등 모든 것이 클로닝된 버전으로!!</code></pre>
+</div>
+      <p class="p-note"><strong>사용 시점:</strong> 슈카월드 스타일 그대로 새 주제를 15분 말대본으로 뽑을 때 새 AGY 창(High 추론)에 복붙.</p>
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">E-2-1. 슈카월드 15비트 말맛대본 복붙 마스터 프롬프트 (실행부)</span>
+      <span class="p-badge">2026-11-29 v7.0 마스터</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>당신은 슈카월드 유튜브 채널의 방송 대본을 100% 역설계 복제하는 전담 작가입니다.
+싸고 가벼운 실행 모델로 넘기지 말고, 최상위 모델(High 추론)로 직접 [여기에 주제/제목 입력] 주제의 15분 분량(공백 제외 5,200~6,200자) 말대본을 작성하세요.
+
+[필수 집필 프로토콜]
+1. 자료 수집: `jev_research` + `jev_fetch`로 IMF·정부·신용평가사·주요 1차 외신만 확보하고, AI 요약 2차 기사나 미검증 수치는 절대 쓰지 마세요.
+2. 4줄 요약 목차 금지 — 원본 15비트 슬롯(B1 오프닝/별명 → B2 숫자·반전·도치 → B3 옛날 썰 연기+&quot;자 하여튼&quot; → B4 자문자답 본론 → B5 성적표 폭격 → B6 한국 비유/지표 구분 → B7 원인①+단어 2회 반복+반론 → B8 &quot;이게 레전드&quot;+1인칭 빙의+콜백 드립 → B9 하이라이트+B3 콜백 → B10 &quot;그런데 중간에 잠깐 궁금한 게 생기죠&quot; → B11 충격 팩트 3연타 → B12 리스크①+상식 되묻기 → B13 보고서 낭독+한국 생활 비유 → B14 정치/상대방 1인칭 빙의+1줄 직역 → B15 한국 연결+열린 마무리)을 1:1로 전부 채우세요.
+3. 절대 5,000자를 평탄하게 통집필하지 말고, 3~4비트마다 문장 평균 길이(18~26자)와 반말 감탄·추임새·1인칭 빙의·반복 펀치가 살아 있는지 대조하며 쓰세요. 군더더기 숫자를 덜어내고 2~3줄마다 찰진 한 줄 은유·드립·짧은 도치 리액션(21위, 5시간, 두 배)을 꽂으세요.
+4. 절대 금지: ~답니다 / ~아세요? / ~더라고요, 첫째·둘째·따라서·또한·반면에, [속도 올림] 같은 AI 태그, 조사 뒤 마침표 토막, 낯선 외국 일반인 실명.
+5. 맨 아래 `## 확인한 1차 공식 출처`에 날짜·기관·URL을 남기세요.</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">E-2-2. 리서치 선행 신규 대본 명령</span>
+      <span class="p-badge">12/01 시연 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>[주제: 예) 젠슨황 엔비디아 복귀 이유]로 새로운 대본 하나 작성해서 html로 만들어줘! 대본 쓰기 전에 jev search + volcanokit으로 유튜브, 기사에서 리서치 하고 대본 써!</code></pre>
+</div>
+      
+<details class="full-doc">
+  <summary>
+    <span class="sum-left">📄 E-2. 슈카월드 말맛대본 v7.0 지침서 전문 (15비트 슬롯표·앵커 5선·7대 장치·체크리스트 전체)</span>
+    <span class="sum-right">클릭해서 전문 펼치기 / 복사</span>
+  </summary>
+  <div class="details-body">
+    <div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">E-2-3. agy용 슈카월드 말맛대본 100% 역설계 · 15비트 칼카피 지침서 v7.0 전문 (169줄)</span>
+      <span class="p-badge">2026-11-29 v7.0 전문 100%</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code># agy용 슈카월드 말맛대본 100% 역설계 · 15비트 칼카피 지침서 (v7.0)
+
+&gt; **기준 원본:** 슈카월드 「첨단 무기에 참교육 당한 아이티 갱단」 (`youtu.be/2oQ4qNnfng8`, 27분 28초, 2026-11-27)
+&gt; **분석 방식:** Speechmatics 정밀 한국어 전사(`2oQ4qNnfng8_transcript.txt`, 508발화 · 9,909자) + 360p 영상 직접 시청 기반.
+&gt; **v7.0 핵심 전환:** 15비트 100% 역설계에 **&#x27;숫자 다이어트 + 2~3줄마다 찰진 은유·드립·짧은 도치 압축&#x27;** 을 결합해 1차 공식 출처 정확성과 방송 말맛을 동시에 잡는다. (저가 실행 모델 위임 금지 · 최상위 모델 직접 집필 필수)
+
+---
+
+## 1. 실패를 막는 4대 절대 원칙 (왜 15비트 1:1 치환인가)
+
+1. **최상위 모델이 직접 집필 (저가 실행 모델 위임 금지):** 대본 문장은 반드시 최상위 모델(High 추론)이 직접 쓴다. 가벼운 모델이나 낮은 추론으로 넘기면 20줄만 지나도 아나운서 설명문으로 회귀한다.
+2. **4줄 요약 목차 금지 → 15비트 슬롯 1:1 치환:** &quot;도입-1부-2부-마무리&quot;만 주면 AI가 기사 요약문을 쓴다. 원본 27분(508문장)을 **15개 비트**로 쪼개 각 비트의 **반복 강조 · 딴길 썰 · 1인칭 빙의 · 콜백 드립 · 공식 문장 1줄 직역**을 그대로 갈아 끼운다.
+3. **5,000자 통집필 금지 → 3~4비트(약 1,000자) 분할 집필:** 한 번에 5,000자를 쓰면 후반부가 평탄해진다. 반드시 원본 실제 대사 30~40줄을 옆에 두고 3~4비트씩 끊어 리듬·반말 감탄 밀도를 유지한다.
+4. **억지 토막 금지 · 뉴스톤 드리프트 방지:** 조사 뒤 마침표 토막은 금지하되, 평균 문장 길이가 27자를 넘거나 구어체 추임새·반말이 8% 밑으로 떨어지면 뉴스 원고로 변질된 것이므로 그 구간을 슈카 입말로 다시 쓴다.
+
+---
+
+## 2. 원본 영상 실측 데이터 (2oQ4qNnfng8 · 508발화 · 27분 17초)
+
+| 측정 항목 | 원본 실측 | 새 대본 목표 기준 |
+|---|---|---|
+| 전체 발화 속도 | **363.0 CPM / 121.7 WPM** (9,909자) | 15분 안팎 대본 = 공백 제외 **5,200~6,200자** |
+| 평균 문장 길이 | **19.5자** (15자 이하 48.2%) | **18~26자** 유지 (27자 초과 시 뉴스톤 드리프트) |
+| 설명체 (`~습니다` + `~어요`) | **35.0%** | **55% 이하**로 억제 (60% 넘으면 아나운서 톤) |
+| 반말 혼잣말 + 명사·도치 강조 | **37.8%** (반말 15.4% + 명사·기타 22.4%) | 자연스러운 감탄·반복·빙의로 **10~25%** 확보 |
+| 실제 다빈도 표지 | `뭐`(44) · `지금`(23) · `근데`(15) · `그래서`(9) · `그러니까`(8) · `아니`(7) · `자`(5) | 논설 접속사 금지, 구어체 표지만 사용 |
+| 원본 0회 가짜 어미 | **`~답니다`(0) · `~아세요?`(0) · `~더라고요`(0)** · `~대요`(1) | 3종 완전 금지 (`~대요`는 2회 이하) |
+
+---
+
+## 3. 원본 508문장 15비트 100% 역설계 슬롯표
+
+새 주제를 넣을 때 아래 **15개 비트 슬롯을 순서대로 1:1 치환**한다.
+
+| 비트 | 원본 구간 | 원본에서 슈카가 쓴 화법 장치 | 새 주제 1:1 치환 미션 |
+|---|---|---|---|
+| **B1** | `[00:07~00:37]` | 가벼운 오프닝 + 뻔뻔한 1줄 별명(`&quot;거의 뭐 정상회의 신&quot;`) | 오늘 주제 훅 + 1줄 별명 + 뉴스에서 본 핵심 사건 띄우기 |
+| **B2** | `[00:38~01:22]` | 공식 숫자 읽기 → 반말 감탄(`&quot;여기서 천 년 있어야 돼&quot;`) → **도치·단어 반복**(`&quot;심지어 1000년&quot;`) | 제목 핵심 숫자 1차 확인 + **의외의 반전 팩트** + 짧은 감탄·반복 |
+| **B3** | `[01:22~02:38]` | 완전히 딴길 새는 **옛날 썰 30초 + 1인칭 연기**(`&quot;아이고 밀고 가고&quot;`) → **`&quot;자 하여튼&quot;`** 복귀 | 주제와 닿는 과거·생활 썰 + 짧은 대화 연기 → `&quot;자 하여튼&quot;` 복귀 |
+| **B4** | `[02:42~04:16]` | 상식 반박 자문자답(`&quot;~냐? 아닙니다&quot;`, `&quot;~잖아. 맞아요&quot;`) → **`&quot;이게 오늘의 주제예요. 왜 그러느냐?&quot;`** | 시청자 첫 의문을 자문자답으로 꺼내 1부 본론 열기 |
+| **B5** | `[04:16~05:37]` | 핵심 성적표/사건 발단을 **짧은 호흡으로 연속 폭격** | 1차 공식 통계 3~4개를 한 문장 한 생각으로 쪼개 제시 |
+| **B6** | `[05:37~06:52]` | **한국 기준 비유**(`&quot;대만 정도 거리야&quot;`) + 오해하기 쉬운 숫자 정리 | 명목 vs PPP 같은 핵심 비교 + 한국 사례 비유 |
+| **B7** | `[06:54~08:32]` | `&quot;그런데 놀랍게도...&quot;` + **핵심 단어 2회 반복 펀치**(`&quot;파병을 했다는 겁니다. 파병을!&quot;`) + 즉시 반론 | 핵심 원인 ① + 숫자/단어 2회 반복 강조 → `&quot;근데 돈만 주면 다 크냐?&quot;` 반론 |
+| **B8** | `[08:33~11:18]` | **`&quot;이게 레전드인데&quot;`** + **1인칭 빙의 대사 3~4줄** + **콜백 드립**(`출장→로켓배송→택배`) | 핵심 원인 ②·③ + 이해관계자 1인칭 빙의 2회 + 앞 소재 콜백 드립 |
+| **B9** | `[11:20~13:55]` | 상징적 하이라이트(`&quot;아마 들어보신 분 있을 거예요&quot;`) + 앞 썰 다시 꺼내는 **콜백 감탄** | 대표 기업·인물·사건 하이라이트 + B3 옛날 썰 콜백 |
+| **B10** | `[15:42~17:14]` | **`&quot;그런데 중간에 잠깐 궁금한 게 생기죠&quot;`** (2부 공식 전환 멘트) | 1부 칭찬을 한 줄로 묶고 정반대 이면/리스크 질문 던지기 |
+| **B11** | `[17:14~19:54]` | **`&quot;와, 이거 보고 좀 깜짝 놀랐네&quot;`** + 충격 팩트 3연타 + 연속 반말 질문 | 2부 핵심 사건(경고·강등·충돌) 3연타로 긴장감 올리기 |
+| **B12** | `[19:54~22:42]` | `&quot;이건 뭐 다 아시니까&quot;` + 배경 숫자 폭격 + 상식 되묻기(`&quot;~가 공짜예요?&quot;`) | 리스크 원인 ① (비용·지정학·구조) + 상식 되묻기 |
+| **B13** | `[22:43~24:00]` | `&quot;제가 직접 봤어요&quot;` + **공식 보고서 낭독 → 한국 생활 비유**(`&quot;월급 300만 원에 이자 24만 원&quot;`) | 리스크 원인 ② + 1차 보고서 인용 → 생활 비유 번역 |
+| **B14** | `[24:01~26:19]` | `&quot;그럼 ~하면 되잖아? 근데 안 돼&quot;` + **정치인/상대방 1인칭 빙의** + **공식 보고서 1줄 직역** | 리스크 원인 ③ + 1인칭 빙의 2~3줄 + `&quot;한마디로 브레이크가 고장 났다!&quot;` 직역 |
+| **B15** | `[26:20~27:13]` | 한국·세계 시각으로 판 살짝 키우기 + **열린 마무리(`&quot;~지 않을까 생각해 봅니다&quot;`)** | 한국과 겹치는 지점 1~2줄 + 설교 없는 열린 엔딩 |
+
+---
+
+## 4. 원본 실제 발화 앵커 5선 (Few-Shot 원문 그대로)
+
+3~4비트씩 쓸 때 아래 실제 원문의 **숨결·반복·반말 전환**을 그대로 옆에 두고 복제한다.
+
+### 앵커 ① 오프닝 · 감탄 · 도치 강조 `[00:07~01:20]`
+&gt; 두 번째 주제 넘어가도록 하겠습니다. 자, 두 번째 주제도 아주 재밌는 주제예요. ... 최대 4만명을 수용할 수 있고요. 최대 천 년의 징역형을 받는다고 합니다. 여기서 천 년 있어야 돼. ... 공개된 사진만 봐도 야, 이거 쉽지 않아? 공개된 게 이 정도예요. 여기에 극단적으로 밀어 넣는다는 거죠. 심지어 1000년.
+
+### 앵커 ② 옛날 썰 + 연기 → &quot;자 하여튼&quot; 복귀 `[01:40~02:38]`
+&gt; 점심시간에만 이발하시는 분이 오셨어. 출장 이발소. 그분이 왜 오셨냐? 점심에 걸리는 애들이 거기 줄로 쫙 서있으면 한 명씩 아이고 아이고 야, 너 가고 이거 밀고 가고 되게 쌌어. 근데 밀어주시는데 2000원인가 밖에 안 됐어요. ... 자 하여튼 이제 엘살바도르 친구들도 그걸 지금 해야 되고요.
+
+### 앵커 ③ 자문자답 + 한국 기준 거리 비유 `[02:42~04:16]`
+&gt; 누구를 잡는다는 거냐? 자국 내 갱단 또 있냐? 아닙니다. ... 근데 아이티는 다른 나라잖아. 맞아요. ... 이게 1900km 떨어져 있습니다. 우리나라에서 대만 정도 거리야. 갑자기 왜 남의 나라 갱단까지 가서 자국 군대를 파병까지 해서 굳이 왜 하냐? 이게 오늘의 주제예요. 왜 그러느냐?
+
+### 앵커 ④ 1인칭 빙의 + 콜백 드립 `[08:50~11:18]`
+&gt; 그래서 얘들이 뭘 하냐? 이게 레전드인데. 유엔의 중재 요청을 합니다. 수신자 유엔 사무총장. 어? 다른 나라가 우리를 쳐들어왔어요. 사람을 죽이네. ... 오라고 했더니 진짜 올 줄은 몰랐다. 야 오더니 총을 쏘잖아. ... 거기로 총알배송이 아니라 로켓배송이 갔습니다. ... 택배를 받지 못해 살았다.
+
+### 앵커 ⑤ 생활 비유 + 공식 입장 1줄 직역 `[22:43~24:00]`
+&gt; 제가 가격을 봤어요. 이게 얼마짜린가? 최저가 399만원입니다. 생각보다 싸. 냉장고 한 대 가격이야. ... 하지만 사간 사람들이 어떻게 쓰는지는 우리가 통제할 수 없다. 어, 야, 아까 무슨 말인지 알겠어요? 그러니까 한마디로 등에 총 달아서 팔지는 않는다. 총은 니들이 달아라.
+
+---
+
+## 5. 슈카월드 진짜 말투 7대 장치 (뉴스 → 방송 입말 변환)
+
+1. **말 두 번 반복 펀치:** 중요한 숫자나 핵심 단어는 바로 뒤에 한 번 더 툭 던진다(`&quot;400조 원이에요. 400조 원.&quot;`, `&quot;두 배예요. 두 배.&quot;`, `&quot;21위.&quot;`).
+2. **1인칭 빙의 최소 3회:** 독일 공장 사장, 런던 이민자, 총선 앞둔 정치인처럼 아이러니한 인물 속에 2~4줄씩 직접 들어가 대사를 친다.
+3. **앞 썰·드립 콜백:** 도입에서 던진 `&quot;버터 5시간 줄&quot;`이나 `&quot;폴란드 배관공&quot;`을 중반·후반에 다시 꺼내 웃음과 통일감을 만든다.
+4. **공식 보고서 낭독 → 1줄 직역:** 정부·신평사 문장을 2줄 읽은 뒤 `&quot;야, 이게 무슨 말인지 알겠어요? 한마디로...&quot;` 하고 생활 비유로 통역한다.
+5. **낯선 외국 일반인 실명 제거:** 한국 시청자가 알 필요 없는 일반인·건축가·분석가 실명은 빼고 `&quot;현지 젊은 직장인&quot;`, `&quot;경제학자&quot;`로 바꾼다.
+6. **가르치지 않는 열린 마무리:** 설교·훈계 없이 `&quot;~지 않을까 생각해 봅니다&quot;`로 담백하게 닫는다.
+7. **숫자 다이어트 + 2~3줄마다 찰진 한 줄 은유·드립:** 숫자 10개를 줄줄이 읽지 말고 핵심 1~2개만 던진 뒤 `&quot;시계 나라라 통계도 0.01초 깎아 먹어&quot;`, `&quot;엔진은 슈퍼카인데 핸들 뺏기 싸움하느라 브레이크 고장&quot;` 같은 한 줄 은유로 2~3줄마다 숨 쉴 틈과 웃음을 만든다.
+
+---
+
+## 6. 절대 금지 5가지
+
+1. **가짜 친근 어미 3종:** `~답니다`, `~아세요?`, `~더라고요/더라구요` (원본 0회. `~대요`는 2회 이하).
+2. **교과서·보고서 말투:** `첫째/둘째/셋째`, `따라서`, `그러므로`, `또한`, `한편`, `이에 따라`, `반면에`, `요약하자면`, `결론적으로`, `되어지고`.
+3. **AI 연출 괄호 태그:** `[속도 올림]`, `[톤 낮춤]`, `[잠깐 멈춤]`, `[피식 웃으며]` 금지.
+4. **억지 조사 토막 문장 &amp; 뉴스톤 장문 드리프트:** 조사 뒤 마침표 금지, 평균 문장 길이 27자 초과 및 구어체 추임새 8% 미만 드리프트 금지.
+5. **미검증 2차 AI 요약 기사 인용:** `creditnews.kr`, `랑펀미디어` 등 AI 요약 매체 전면 배제.
+
+---
+
+## 7. 1차 공식 자료 수집·팩트체크 규칙 (jev-search + volcanokit)
+
+1. **제목 질문부터 1차 확정치 확인:** IMF·세계은행·유로스타트·정부 공식 발표에서 최신 확정치와 수정 반전까지 확인한다.
+2. **명목 vs PPP 명확히 구분:** 명목 GDP(달러 총량/1인당)와 구매력 기준(PPP)을 섞어 말하지 않고 방송에서 직접 짚어 준다.
+3. **1차 신뢰 출처만 채택:** 국제기구(IMF·OECD·Eurostat), 정부(`gov.pl` 등), 3대 신평사(S&amp;P·Moody&#x27;s·Fitch), 주요 글로벌 언론(Reuters·Bloomberg·FT·The Guardian)만 사용한다.
+4. **대본 하단 출처 명시:** `## 확인한 1차 공식 출처`에 기관·날짜·핵심 수치·URL을 전부 남긴다.
+
+---
+
+## 8. 새 주제 바로 적용: agy 복붙 마스터 프롬프트 &amp; 15비트 뼈대 템플릿
+
+### ① 복붙 마스터 프롬프트 (새 agy 창에 그대로 붙여넣기)
+
+```text
+당신은 슈카월드 유튜브 채널의 방송 대본을 100% 역설계 복제하는 전담 작가입니다.
+싸고 가벼운 실행 모델로 넘기지 말고, 최상위 모델(High 추론)로 직접 [여기에 주제/제목 입력] 주제의 15분 분량(공백 제외 5,200~6,200자) 말대본을 작성하세요.
+
+[필수 집필 프로토콜]
+1. 자료 수집: `jev_research` + `jev_fetch`로 IMF·정부·신용평가사·주요 1차 외신만 확보하고, AI 요약 2차 기사나 미검증 수치는 절대 쓰지 마세요.
+2. 4줄 요약 목차 금지 — 원본 15비트 슬롯(B1 오프닝/별명 → B2 숫자·반전·도치 → B3 옛날 썰 연기+&quot;자 하여튼&quot; → B4 자문자답 본론 → B5 성적표 폭격 → B6 한국 비유/지표 구분 → B7 원인①+단어 2회 반복+반론 → B8 &quot;이게 레전드&quot;+1인칭 빙의+콜백 드립 → B9 하이라이트+B3 콜백 → B10 &quot;그런데 중간에 잠깐 궁금한 게 생기죠&quot; → B11 충격 팩트 3연타 → B12 리스크①+상식 되묻기 → B13 보고서 낭독+한국 생활 비유 → B14 정치/상대방 1인칭 빙의+1줄 직역 → B15 한국 연결+열린 마무리)을 1:1로 전부 채우세요.
+3. 절대 5,000자를 평탄하게 통집필하지 말고, 3~4비트마다 문장 평균 길이(18~26자)와 반말 감탄·추임새·1인칭 빙의·반복 펀치가 살아 있는지 대조하며 쓰세요. 군더더기 숫자를 덜어내고 2~3줄마다 찰진 한 줄 은유·드립·짧은 도치 리액션(21위, 5시간, 두 배)을 꽂으세요.
+4. 절대 금지: ~답니다 / ~아세요? / ~더라고요, 첫째·둘째·따라서·또한·반면에, [속도 올림] 같은 AI 태그, 조사 뒤 마침표 토막, 낯선 외국 일반인 실명.
+5. 맨 아래 `## 확인한 1차 공식 출처`에 날짜·기관·URL을 남기세요.
+```
+
+### ② 15비트 말대본 슬롯 템플릿
+
+```markdown
+# [영상 제목]
+
+## 도입 (B1~B3 · 약 15%)
+- [B1] 오프닝 + 1줄 별명 + 뉴스 속 핵심 발표 띄우기
+- [B2] 제목 숫자 1차 확정치 확인 + 반전 팩트 + 단어 반복·도치(&quot;딱 80억 달러 차이. 21위.&quot;)
+- [B3] 20~30초 옛날/생활 썰 + 짧은 대화 연기 → &quot;자 하여튼&quot;으로 본론 복귀
+
+## 1부. [핵심 질문: 왜 유독 여기만?] (B4~B9 · 약 45%)
+- [B4] 자문자답 반박 → &quot;이게 오늘의 주제예요. 왜 그러느냐?&quot;
+- [B5] 핵심 성적표 3~4개 짧은 호흡으로 연속 제시
+- [B6] 오해하기 쉬운 지표 구분(명목 vs PPP 등) + 한국 기준 비유
+- [B7] 핵심 원인 ① + 핵심 숫자 2회 반복 펀치 + &quot;근데 돈만 주면 다 크냐?&quot; 반론
+- [B8] 핵심 원인 ②·③ + &quot;이게 레전드인데&quot; + 1인칭 빙의 2회 + 콜백 드립
+- [B9] 상징적 하이라이트 + B3 옛날 썰 콜백 감탄
+
+## 2부. [&quot;그런데 중간에 잠깐 궁금한 게 생기죠&quot;] (B10~B14 · 약 35%)
+- [B10] 공식 전환 멘트 + 1부 요약 뒤집는 핵심 의문
+- [B11] &quot;와, 이거 보고 좀 깜짝 놀랐네&quot; + 충격 사건 3연타
+- [B12] 리스크 원인 ① + 상식 되묻기(&quot;~가 공짜예요?&quot;)
+- [B13] 1차 공식 보고서 낭독 → 한국 생활 비유 통역
+- [B14] 리스크 원인 ③ + 1인칭 빙의 + &quot;한마디로 ~잖아!&quot; 1줄 직역
+
+## 마무리 (B15 · 약 5%)
+- [B15] B3·B8 콜백 요약 + 한국 연결 + &quot;~지 않을까 생각해 봅니다.&quot; 열린 엔딩
+
+## 확인한 1차 공식 출처
+- [기관/언론명 (날짜)] 핵심 수치 — URL
+```
+
+---
+
+## 9. 최종 자가 검수 체크리스트 (10항목)
+
+- [ ] 15개 비트 슬롯(B1~B15)이 빠짐없이 들어갔으며, 도입 썰 뒤 `&quot;자 하여튼&quot;`과 2부 `&quot;그런데 중간에 잠깐 궁금한 게 생기죠&quot;`가 살아 있는가?
+- [ ] 평균 문장 길이가 **18~26자** 안팎이며 뉴스 낭독체(30자 이상)로 풀어지지 않았는가?
+- [ ] 자연스러운 반말 감탄·되묻기·단어 2회 반복 펀치가 전 구간에 고르게 살아 있는가?
+- [ ] 이해관계자 **1인칭 빙의 대사**가 최소 3회 이상, 앞 썰·드립 **콜백**이 최소 2회 이상 들어갔는가?
+- [ ] 공식 발표·보고서를 읽은 뒤 쉬운 말 1줄 직역과 한국 기준 생활 비유가 바로 붙어 있는가?
+- [ ] 1차 공식 출처(IMF·통계청·신평사·주요 외신)만 쓰고, AI 요약 2차 매체를 완전 배제했는가?
+- [ ] 낯선 외국 일반인 실명을 빼고, 명목 vs PPP 같은 핵심 경제 지표를 정확히 구분했는가?
+- [ ] `~답니다`, `~아세요?`, `~더라고요`, `첫째/둘째`, `따라서/또한/반면에`, `[속도 올림]`이 0건인가?
+- [ ] 마무리가 설교가 아니라 `&quot;~지 않을까 생각해 봅니다&quot;` 열린 여운으로 끝나는가?
+- [ ] `check_syuka.py` 실행 결과 `[RESULT: PASS]`가 나왔는가?</code></pre>
+</div>
+  </div>
+</details>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">E-3. 첫 장면 · 서사 구성 10대 편집 전략</span>
+      <span class="p-badge">2026-12-09 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>전략 1 (결말 선공개형): [결말/최고조 대사] → [발단] → [전개] → [위기]
+전략 2 (충격 폭로형): [결정적 폭로/망언] → [주변인 경악 리액션] → [사건의 전말(과거)] → [결말]
+전략 3 (감정 폭발형): [가장 분노/오열/웃는 대사] → [왜 이렇게 됐는지 이유 설명] → [결말]
+전략 4 (인지부조화/급발진형): [가장 평온한 대사] → [0.1초 만에 갑작스러운 파국/갈등 대사] → [발단]
+전략 5 (미스터리 떡밥형): [의문스러운 한마디] → [내레이션의 추리/질문] → [진실 폭로(하이라이트)]
+전략 6 (제3자 관찰자/리액션 먼저형): [주변인/패널의 황당해하는 리액션] → [메인 화자들의 갈등] → [일침/결론]
+전략 7 (타임어택 카운트다운형): [파국 직전의 긴박한 대사] → [내레이션: &quot;정확히 X시간 전&quot;] → [점층적 갈등 고조]
+전략 8 (시점 교차/핑퐁형): [A의 변명/주장] → [B의 반박] → [내레이션 개입] → [진짜 팩트 폭로]
+전략 9 (사이다/참교육형): [답답한 빌런/고구마 발언] → [참다못한 사이다 일침(하이라이트)] → [당황하는 리액션]
+전략 10 (만약에/분기점형): [파국 결말] → [내레이션: &quot;이때 이 말을 안 했다면?&quot;] → [결정적 말실수 대사] → [나비효과 폭발]</code></pre>
+</div>
+      <p class="p-note"><strong>참고:</strong> 차분한 다큐·사건·서사형 롱폼은 10/21 「AI 유튜브 대본 DNA 엔진 v5」 지침서(1박 7체인 DNA 추출 → 2박 무한 복제)를 함께 첨부해 사용합니다.</p>
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">E-4. [다큐·서사형 롱폼용] 클로닝 진입 문구 + DNA 엔진 v5</span>
+      <span class="p-badge">2026-10-21 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>레퍼런스 영상 링크: (여기에 영상 링크)
+
+이 링크의 영상을 100% 클로닝해서 새로운 소재로 롱폼을 만들거야! 내러티브, 구성, 그래픽, 효과, 자막폰트, 색상등 모든 걸 100% 클로닝 해줘!
+100% 클로닝 해서 내가 어떤 소재를 주던 어떤 주제던지 해당 채널의 스타일대로 나올 수 있게 해줘!
+칼카피할 때 이 영상의 대본 구성과 구조가 어떻게 되어 있는지 꼭 정리해 줘.
+대본은 아래 「AI 유튜브 대본 DNA 엔진 v5」 지침서로 이 영상의 DNA를 먼저 뽑고, 그 DNA로 써 줘.</code></pre>
+</div>
+
+      <!-- F -->
+      <div class="prompt-group-title" id="prompt-f">F. 보이스 매칭 · 「정보의 신」 조립 · 16대 화면 규칙 · 썸네일 원문 (12/01 시연)</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">F-1-1. ElevenLabs v4 원본 F0 주파수 매칭 10명 샘플링</span>
+      <span class="p-badge">12/01 시연 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>일레븐랩스에서 [레퍼런스 채널명: 예) 슈카월드]랑 가장 주파수 대역이 비슷하면서 사람처럼 감정 표현이나 말맛이 아주 맛깔나는 목소리 10개 정도만 리스트업해서 짧은 대본으로 샘플 만들어줘</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">F-1-2. 확정 성우 본편 나레이션 분할 생성 + 마스터링</span>
+      <span class="p-badge">12/01 시연 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>들어보니까 [1번 성우명]가 제일 좋다. 이걸로 하자. 내가 대본을 줄 테니 아래 대본으로 나레이션 만들어 줘. (제목·지문·출처는 읽지 않게 자동 파싱하고, 15비트 분할 생성 후 무음 정돈·잡음 제거·-14.0 LUFS / -1.0 dBTP 리미터 마스터링까지 완료해 줘)
+[대본 파일 경로 또는 전문 첨부]</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">F-2. 「정보의 신」 레퍼런스 롱폼 조립 + 16대 화면 규칙 앞단 선반영 통합 블록</span>
+      <span class="p-badge">12/01 1차 9대 + 2차 7대 통합</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>[레퍼런스 링크 첨부: 예) https://www.youtube.com/watch?v=uUUdmolhFDs (정보의 신)]
+
+네가 만들어준 나레이션 너무 맘에 들고 위 영상과 같이 실사영상, 유튜브 클립 + 실사 이미지 + 무료영상(픽사베이·펙셀 등) + 기사 혹은 자료화면에 가벼운 모션만(밑줄 긋거나 화살표로 가리키거나 동그라미 치거나 박스 치는 등) 들어가면 돼.
+가장 중요한 것은 재료 수급이야. jev-search + 볼케이노킷으로 유튜브 클립 등 최대한 자료 많이 받아서 위 링크 같이 네가 만들어준 대본과 나레이션 가지고 만들어줘.
+
+[롱폼 영상 조립 전 앞단 필수 고정 규칙 — 12/01 1차 9대 + 2차 7대 화면 규칙 통합]
+1. 원본 소스의 뉴스 자막·방송사 로고가 보이지 않게 충분히 확대하고, 인물/피사체를 정중앙 정렬할 것.
+2. 위키미디어 위주 대신 구글 이미지 검색으로 깨끗한 고화질 실사 이미지 위주 수급 + 카메라 무빙·가벼운 모션 애니메이션 적용.
+3. 수급 이미지의 원본 가로세로 비율 강제 유지(얼굴·피사체 찌그러짐/눌림 절대 금지). 비율이 다른 사진은 블러 처리된 배경 화면 위에 깨끗하게 크롭 배치.
+4. 펙셀(Pexels)·픽사베이(Pixabay) 등 워터마크가 박힌 스톡 영상·이미지 전면 제외.
+5. 뉴스 기사는 모션 카드로 임의 생성하지 말고, 볼케이노킷으로 실제 인터넷 기사를 브라우저에서 사람이 캡처한 것처럼 잘라 중앙 배치 후 핵심 문장에 밑줄·화살표·동그라미·박스 강조.
+6. 컷이 튀지 않게 씬 컷 디텍션(Scene Cut Detection) 고도화 적용 + 각 컷 앞뒤 3~5프레임 정리.
+7. 대본 맥락과 무관한 생뚱맞은 영상·사진 전면 배제, 대본 각 문장과 1:1로 정확히 일치하는 자료만 배치.
+8. 자막 디자인: 하단 자막 박스 검정색 100% 불투명도 + 페이퍼로지(Paperlogy) 폰트 + 자간 -20 + 넷플릭스 한국어 자막 규칙 적용(하단 1줄 유지).
+9. 자막 싱크: Speechmatics 단어 타임스탬프 기반으로 나레이션과 정확히 일치시킬 것.
+10. 전체 컷 비율·전환 리듬은 첨부한 레퍼런스(&#x27;정보의 신&#x27;) 구조와 비율을 그대로 따를 것.</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">F-3-1. 실사 Cloudflare 누끼 썸네일 생성 (인물 AI 금지)</span>
+      <span class="p-badge">12/01 시연 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>[레퍼런스 썸네일 이미지 첨부]
+
+아까 만들었던 영상의 썸네일을 이런 식으로 만들려고 하는데 자막뉴스, 속보, 채널A 로고는 빼주고 이렇게 대결구도로 만들어 주고 하단 글씨는 gmarket sans 폰트로 굵게, 자간은 -20, 행간은 좁게 해서 [강조 숫자/키워드: 예) 9,440억]이 눈에 잘 띄게 색상으로 넣어주고 절대로 인물은 AI로 하지 말고 실사 이미지를 클라우드플레어로 누끼 따서 만들어줘! 그 외에는 GPT Image 2로 만들어줘!</code></pre>
+</div>
+      
+<div class="prompt-card">
+  <div class="prompt-bar">
+    <div class="prompt-meta">
+      <span class="prompt-title">F-3-2. 벤치마크 100~200개 «인간의 감정» 기준 썸네일·제목 역설계</span>
+      <span class="p-badge">12/01 시연 원문</span>
+    </div>
+    <button type="button" class="copy-btn" onclick="copyPrompt(this)" aria-label="프롬프트 복사">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+      <span>복사</span>
+    </button>
+  </div>
+  <pre class="prompt-code"><code>[잘 터진 벤치마크 채널의 썸네일·제목 100~200개 수집본 또는 링크 첨부]
+
+1. 대본을 카피해 &gt;&gt;&gt;&gt;&gt;&gt;&gt; 말대본
+2. 이 잘된 채널의 썸네일과 제목 패턴을 분석하고 카피할 때, 반드시 &#x27;인간의 감정&#x27;(분노 · 측은함 · 놀람 · 불안 · 통쾌함 · 호기심 등)에 중점을 맞춰 분류·정리하고, 구도·폰트·가로 글자 수·투톤 하이라이트 색상·실사 인물 배치까지 함께 역설계해 줘!</code></pre>
+</div>
+    </section>
+
+    <!-- ④ 필요 도구·스킬·사이트·준비물 -->
+    <section class="section" id="sec-tools">
+      <h2><span class="sec-num">④</span> 칼카피에 필요한 도구 · 스킬 · 사이트 · 준비물</h2>
+
+      <h3>1. AI 실행 환경 &amp; 모델 분배</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:22%">도구 / 모델</th>
+              <th style="width:32%">역할</th>
+              <th style="width:46%">핵심 세팅 · 비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>AGY (Antigravity CLI)</strong></td>
+              <td><strong>칼카피 메인 엔진</strong> (영상·음성 멀티모달 직접 시청·분석·대본·제작 일괄)</td>
+              <td><code>agy --dangerously-skip-permissions</code> → <code>/model → orchestrator</code> (기본 <code>neon + hydrogen + medium</code>). 잔여 한도는 <code>/usage</code>·<code>/quota</code>. <em>(AGY 단독 운영 가능 — 12/06)</em></td>
+            </tr>
+            <tr>
+              <td><strong>3단계 모델 분배 · 2단 콤보 (권장)</strong></td>
+              <td><strong>신규 칼카피(<code>---v1</code>) 품질·속도 최적화</strong></td>
+              <td>1단계 단순 거르기(<code>jev</code> + <code>Flash Low</code>) → 2단계 중간(<code>Carbon Low</code>) → <strong>신규 1편: <code>Neon High</code> 설계·구현 → <code>Carbon Medium</code> 렌더 전 앞단 핀셋 교정 1회</strong> → <strong>2편+ 양산: <code>Neon Medium</code> 단독</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Claude Code (<code>Opus 5.5</code>)</strong></td>
+              <td>코딩·스크립트·MCP/렌더러 수정·프리셋 양산</td>
+              <td>복잡한 코드·파이프라인 유지보수에 활용. <em>(단, 계정 안전을 위해 다중 연동 호출보다 AGY 단독 창 사용 권장)</em></td>
+            </tr>
+            <tr>
+              <td><strong>TypeSafe Jev (<code>jev-1.13/1.14</code>)</strong></td>
+              <td>0.2초 초고속 소재 점수화·분류·그림 1차 검수·<code>jev-search</code></td>
+              <td>반드시 <strong>볼케이노킷 연동</strong> (공용 검색 서버 차단 우회 — 12/09)</td>
+            </tr>
+            <tr>
+              <td><strong>Codex CLI (ChatGPT)</strong></td>
+              <td><strong>GPT Image 2</strong> 배경/이미지 생성 · 초벌 분석</td>
+              <td><code>OPENAI_API_KEY</code> 미설정 시 구독 한도 사용 (설정 시 장당 종량 과금 주의)</td>
+            </tr>
+            <tr>
+              <td><strong>하네스2 (Harness²)</strong></td>
+              <td>규칙 망각·땜질·무한루프 기계 차단 (구독 전용 0원)</td>
+              <td>경량 입구(<code>AGENTS.md</code>) + 5단계 훅 + 로컬 정본 창고 연동</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2. 영상 · 음성 · 폰트 분석 도구 &amp; 스킬</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:24%">도구 / 사이트</th>
+              <th style="width:46%">용도</th>
+              <th style="width:30%">접속 / 비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>클로드눈 (영상 분석 스킬)</strong></td>
+              <td>유튜브/로컬 영상 → 8열 <strong>컷표 PNG + 컷 길이·톤 JSON + 12fps 확대 판독</strong></td>
+              <td>로컬 Python/FFmpeg 분석 스킬</td>
+            </tr>
+            <tr>
+              <td><strong>클로드귀 (음성 분석 스킬)</strong></td>
+              <td>영상/음성 → <strong>소리표 PNG + 효과음 시각/종류 + BGM 비율 + LUFS + Speechmatics 대사</strong></td>
+              <td>로컬 오디오 분석 스킬</td>
+            </tr>
+            <tr>
+              <td><strong>Speechmatics</strong></td>
+              <td>정밀 단어 타임스탬프 전사 (Whisper 대비 한국어 단어 싱크 정밀)</td>
+              <td>API 연동</td>
+            </tr>
+            <tr>
+              <td><strong>Apple Vision OCR</strong></td>
+              <td>화면 자막 위치·bbox 화소 실측</td>
+              <td>macOS 네이티브</td>
+            </tr>
+            <tr>
+              <td><strong>폰트폰트 (<code>fontfont.app</code>)</strong></td>
+              <td>레퍼런스 캡처 → 폰트 이름 1위 특정 (무료·비로그인, 글자 줄만 크롭 시 <strong>97.7%</strong>)</td>
+              <td><a href="https://fontfont.app" target="_blank" rel="noopener">https://fontfont.app</a></td>
+            </tr>
+            <tr>
+              <td><strong>눈누 (<code>noonnu.cc</code>)</strong></td>
+              <td>상업·<strong>영상 사용 가능</strong> 무료 한글 <code>.ttf</code> 다운로드 (1,782종)</td>
+              <td><a href="https://noonnu.cc" target="_blank" rel="noopener">https://noonnu.cc</a></td>
+            </tr>
+            <tr>
+              <td><strong>REA × agy (<code>rea-agents</code>)</strong></td>
+              <td>막힌 확장/앱/프로그램 역설계 분석 (AGY 단독 실행)</td>
+              <td><code>npm i -g rea-agents@latest</code></td>
+            </tr>
+            <tr>
+              <td><strong>커뮤니티 보조툴 3종</strong> <em>(참고)</em></td>
+              <td><code>hypit</code>(자동 변형 에이전트) · <code>rea-video</code>(샷별 제작방식 <code>VIDEO.md</code>) · <strong><code>쇼폭칼도리</code></strong>(원본 vs 내 영상 비교·펜 표시 앱)</td>
+              <td>15~30초 앞단 샘플 비교 시 활용 권장</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>3. 소재 발굴 · 리서치 · 브라우저 자동화</h3>
+      <ul>
+        <li><strong>볼케이노맵 (<a href="https://volcanoai.io/map" target="_blank" rel="noopener">volcanoai.io/map</a>):</strong> 매일 갱신 트래픽 지도 · 빈집 · 각도기(비틀기) · 꼬꼬무 · 프리셋 추천</li>
+        <li><strong>볼케이노킷 2.0 (크롬 확장 · 로컬 브릿지):</strong> <code>jev-search</code> 로그인 검색 · 실제 뉴스 브라우저 캡처 · Google Flow 에이전트 제어 · 유튜브 다국어 등록 · 채널 프로필별 제어</li>
+        <li><strong>리믹스파인더 (<code>volcano_remixfinder</code>):</strong> 틱톡/릴스/쇼츠 최초 원조 + 한국 빈집 + 누운 소재 탐지</li>
+        <li><strong>TikHub API</strong> (해외 무자막 100만+ 원본) · <strong>NexLev MCP</strong> (해외 롱폼 아웃라이어 10~50x · RPM $10+) · <strong>vidIQ (무료 버전)</strong> · <strong>Naver API HUB</strong> (국내 인물·자료)</li>
+      </ul>
+
+      <h3>4. 보이스 · 효과음 · 이미지 · 누끼 · 렌더 · 업스케일</h3>
+      <ul>
+        <li><strong>보이스:</strong> <strong>ElevenLabs v4 API</strong> (롱폼, F0 매칭 + 해시 캐시로 크레딧 70~80% 절감) · <strong>볼케이노 트리소나</strong> (Apple Silicon 맥·NVIDIA PC 무료 로컬 합성, 12/08) · <strong>타입캐스트</strong> (쇼츠) · <strong>Fish Audio</strong> (가성비 대안)</li>
+        <li><strong>효과음 · BGM:</strong> <a href="https://www.myinstants.com/ko/index/kr/" target="_blank" rel="noopener">myinstants.com</a> · <code>htdemucs</code> 3트랙 분리 · Suno AI 유료(4단계 송캠프) · 플로우 뮤직 무료</li>
+        <li><strong>이미지 · 영상 생성:</strong> <strong>Google Flow + 볼케이노킷</strong> (0크레딧 <code>Nano Banana 2.1 / 2 Lite / Pro</code>, 한 통 최대 10개) · <strong>GPT Image 2</strong> (배경·썸네일 배경)</li>
+        <li><strong>누끼:</strong> <strong>Cloudflare Images 워커</strong> (월 5,000장 무료 · 실사 썸네일/인물 기본) · 정밀 퍼펫 <code>SAM 3.1 + ViTMatte</code></li>
+        <li><strong>렌더 · 모션 · 업스케일:</strong> <strong>HyperFrames</strong> (HTML→영상, 에디터 타임라인이 재사용 항소 증빙 겸용) · <strong>Playwright</strong> (한글 타이포) · <strong>FFmpeg GPU 하드웨어 인코딩</strong> (<code>h264_videotoolbox</code> / NVENC · <code>cas=0.86</code> · 2-Pass <code>.ass</code>) · <strong>Real-ESRGAN</strong> (720p 이하 저화질·썸네일 인물 한정) · 외부 GPU 필요 시 <strong>Vast.ai RTX 4090</strong> (오토빌링 OFF · 완료 즉시 삭제)</li>
+      </ul>
+
+      <h3>5. 칼카피 착수 전 필수 준비물 체크리스트 <span style="font-size:0.8rem;color:var(--muted);font-weight:500;">(클릭해 체크 · 자동 저장)</span></h3>
+      <ul class="checklist" id="prepChecklist">
+        <li><input type="checkbox" id="chk1" /><span><strong>독립 새 작업 폴더 생성</strong> (기존 프리셋·프로젝트와 완전 격리)</span></li>
+        <li><input type="checkbox" id="chk2" /><span><strong>AGY 단독 창 <code>/model → orchestrator</code> 확인</strong> + 볼케이노 MCP <code>/mcp</code> 초록 연결 확인</span></li>
+        <li><input type="checkbox" id="chk3" /><span><strong>볼케이노킷 2.0 크롬 확장 실행</strong> + <code>jev-search</code> 볼케이노킷 연동 확인</span></li>
+        <li><input type="checkbox" id="chk4" /><span><strong>벤치마크 채널(실제 사람 말맛 채널) 대표 영상 3~5편 링크</strong> + 시청자 댓글 반응 + 썸네일 캡처 확보</span></li>
+        <li><input type="checkbox" id="chk5" /><span><strong>숏폼 칼카피 시 첨부용 강의 자료 PDF</strong> (<code>프리미엄_1강_자료.pdf</code> 등) 준비</span></li>
+        <li><input type="checkbox" id="chk6" /><span><strong><code>fontfont.app</code> → <code>noonnu.cc</code></strong>에서 받은 상업·영상 무료 <code>.ttf</code> 파일과 절대경로 확보</span></li>
+        <li><input type="checkbox" id="chk7" /><span><strong>API 키 준비 (모든 서비스 자동 충전 OFF 필수):</strong> TypeSafe Jev, Speechmatics, ElevenLabs (또는 트리소나 로컬 설치), Naver API HUB, Cloudflare 누끼</span></li>
+      </ul>
+    </section>
+
+    <!-- ⑤ 핵심 팁 · 주의사항 -->
+    <section class="section" id="sec-tips">
+      <h2><span class="sec-num">⑤</span> 핵심 팁 · 주의사항 · 자주 하는 실수</h2>
+      <div class="tip-list">
+        <div class="tip-item">
+          <h4>1. “껍데기 잡도리에 하루 종일 쓰지 말고, 소재·재료 수급·음성 차별화에 집중하라” (12/09 강조)</h4>
+          <p>롱폼은 화려한 3D 모션보다 <strong>볼케이노맵 빈집 소재 + 말맛 대본 + F0 매칭/트리소나 목소리 + 대본과 1:1로 맞는 실사·기사 재료 수급</strong>이 조회수를 결정합니다.</p>
+        </div>
+        <div class="tip-item">
+          <h4>2. 글대본 금지, 반드시 ‘말대본 + 말맛’ · 3~4비트 분할 집필 (11/29 · 12/01 · 12/03)</h4>
+          <p>AI에게 한 번에 5,000자를 쓰거나 저가 모델에 위임하면 20줄 만에 아나운서 설명문으로 무너집니다. 최상위 모델(High 추론)로 <strong>3~4비트씩 끊어 쓰고</strong> <code>~답니다/~아세요?/~더라고요</code>와 AI 괄호 태그를 0건으로 막으세요.</p>
+        </div>
+        <div class="tip-item">
+          <h4>3. 폰트는 AI 짐작 금지 — 글자 줄만 바짝 잘라 <code>fontfont.app</code> (11/19)</h4>
+          <p>화면 전체를 넣으면 일치율 30.2%, <strong>글자 줄만 바짝 잘라 넣으면 97.7%</strong>입니다. AI에게 “비슷한 폰트 찾아” 대신 <strong><code>.ttf</code> 절대경로</strong>를 넘겨 화소 실측시키세요.</p>
+        </div>
+        <div class="tip-item">
+          <h4>4. 썸네일 인물은 절대 AI 생성 금지 (12/01)</h4>
+          <p>AI로 뽑은 인물은 광원·광질이 부자연스러워 클릭률이 떨어집니다. <strong>인물은 100% 실사 사진 + Cloudflare 누끼</strong>, 배경만 GPT Image 2로 만들고 자간 <code>-20</code>·투톤으로 0.3초 가독성을 맞추세요.</p>
+        </div>
+        <div class="tip-item">
+          <h4>5. 저작권 · CID · 재사용 방어선 준수</h4>
+          <p><strong>구조·리듬·문법만 100% 복제</strong>하고 원본 문장·비유 내용·로고·음원·원본 클립 그대로 쓰기는 금지합니다. 원본 클립 사용 시 컷 2.8~3.2초, 자체 해설 60~70%+, 1.1배속(원피치), 확대·중앙 정렬, 배급사 허용표를 지키세요(디즈니·소니·국내 지상파/종편/CJ/일드/텐센트 주의). 재사용 항소 대비로 <strong>HyperFrames 에디터 타임라인</strong>을 증빙으로 활용하며, 기존 영상 삭제 금지·애드센스 입금 후 항소 원칙을 따릅니다.</p>
+        </div>
+        <div class="tip-item">
+          <h4>6. 실전 워크플로우 최적화 — 앞단 완결 &amp; 오감 기준 1회 렌더</h4>
+          <p>구버전 지침서의 완성본 사후 반복 검수(9분할·22장 반복 재렌더)에 시간을 낭비하지 마세요. <strong>12/01 16대 화면 규칙·사실 대조·자막·폰트·1:1 물증·크롭·페이드를 렌더 전 앞단에서 100% 완결</strong>하고, 15~30초 샘플로 톤을 확정한 뒤 본편은 <strong>GPU 1회 렌더</strong>로 깔끔하게 마무리하는 것이 효율적입니다. (수 px·0.05초·±1~2 LU 등 사람이 눈·귀로 구분할 수 없는 미세 수치에 집착하지 마세요.)</p>
+        </div>
+        <div class="tip-item">
+          <h4>7. AGY 계정 안전 &amp; API 과금 주의</h4>
+          <p>공동구독·다중 세션 동시 실행 시 계정 정지 사례가 보고된 바 있어 <strong>AGY 단독 창 운영</strong>을 권장합니다. 또한 ElevenLabs·OpenAI·Vast.ai 등 모든 외부 API 서비스는 <strong>자동 충전(Auto top-up)을 반드시 OFF</strong>로 설정해 두세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ 참고 출처 목록 -->
+    <section class="section" id="sec-sources">
+      <h2><span class="sec-num">⑥</span> 참고 출처 목록 (강의 · 공지 기준)</h2>
+      <div class="source-grid">
+        <div class="source-box">
+          <h4>최신 롱폼 칼카피 풀스택 (11/19~12/09)</h4>
+          <ul>
+            <li>2026-11-19 오프라인 특강 — 폰트 3단계 · 하네스2 · 단독 AGY 칼카피 공식</li>
+            <li>2026-11-27 공지방 장문원문 — AGY용 0~23항목 복제 규격서 (157줄)</li>
+            <li>2026-11-28 초청특강 후반 — 롱폼 주력 이유 · jev-search × 볼케이노킷 소재 찾기</li>
+            <li>2026-11-29 공지방 장문원문 — 슈카월드 말맛대본 v7.0 지침서 (169줄)</li>
+            <li>2026-12-01 게릴라 특강 — 볼케이노킷 · 슈카월드 롱폼 · 정보의 신 16대 규칙 · F0 보이스 · 실사 누끼 썸네일</li>
+            <li>2026-12-03~10 최신 실전 공지 — 땜질 금지 절대 규칙 · 트리소나 · 볼케이노맵 · 10대 편집 전략</li>
+          </ul>
+        </div>
+        <div class="source-box">
+          <h4>숏폼 · 다큐 · 영구 엔진 참고 (09~11월)</h4>
+          <ul>
+            <li>2026-10-08 숏폼 칼카피 확정판 — 6칸 측정표 &amp; 후속 4종 + <code>프리미엄_1강_자료.pdf</code></li>
+            <li>2026-10-19~25 채널 분석·원조 추적·그림체 역설계 특강</li>
+            <li>2026-10-21 게릴라 특강 — 롱폼 대본 클로닝 지침서 (AI 유튜브 대본 DNA 엔진 v5)</li>
+            <li>2026-10-31 롱폼 역설계 지침서 V1 (SSOT JSON 규격화)</li>
+            <li>2026-11-11~18 커뮤니티 보조 워크플로우 — <code>---v1</code> 리메이크 · <code>hypit</code> · <code>rea-video</code> · <code>쇼폭칼도리</code></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      쇼츠대폭발식 유튜브 채널 칼카피 완전 정리 · 2026-12-11 공개 공유판<br/>
+      본 문서는 누구나 로그인 없이 열람·복사할 수 있도록 개인 경로 및 계정 정보를 제외한 공개 정리본입니다.
+    </footer>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">클립보드에 복사되었습니다!</div>
+
+<script>
+// Toast
+let toastTimer;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2000);
+}
+
+// One-click copy with fallback
+async function copyPrompt(btn) {
+  const card = btn.closest('.prompt-card');
+  const code = card.querySelector('.prompt-code code').innerText;
+  let ok = false;
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(code);
+      ok = true;
+    } catch (e) {}
+  }
+  if (!ok) {
+    const ta = document.createElement('textarea');
+    ta.value = code;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  if (ok) {
+    const span = btn.querySelector('span');
+    const orig = span.textContent;
+    btn.classList.add('copied');
+    span.textContent = '✓ 복사됨';
+    showToast('프롬프트가 클립보드에 복사되었습니다!');
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      span.textContent = orig;
+    }, 1800);
+  } else {
+    showToast('복사에 실패했습니다. 직접 선택해 복사해 주세요.');
+  }
+}
+
+// Expand / Collapse all full-doc details
+function toggleAllDetails(open) {
+  document.querySelectorAll('details.full-doc').forEach(d => { d.open = open; });
+  showToast(open ? '장문 원문 2종을 모두 펼쳤습니다.' : '장문 원문을 모두 접었습니다.');
+}
+
+// Dark mode
+function applyDark(isDark) {
+  document.body.classList.toggle('dark', isDark);
+  const btn = document.getElementById('btnDark');
+  btn.textContent = isDark ? '☀️ 라이트' : '🌙 다크';
+  try { localStorage.setItem('kalcopy_dark', isDark ? '1' : '0'); } catch (e) {}
+}
+function toggleDark() {
+  applyDark(!document.body.classList.contains('dark'));
+}
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem('kalcopy_dark');
+    if (saved === '1') applyDark(true);
+    else if (saved === null && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) applyDark(true);
+  } catch (e) {}
+})();
+
+// Font size
+function setFontSize(sz) {
+  document.body.classList.remove('fs-sm', 'fs-lg');
+  if (sz === 'sm') document.body.classList.add('fs-sm');
+  if (sz === 'lg') document.body.classList.add('fs-lg');
+  ['btnFsSm', 'btnFsMd', 'btnFsLg'].forEach(id => document.getElementById(id).classList.remove('active'));
+  document.getElementById(sz === 'sm' ? 'btnFsSm' : sz === 'lg' ? 'btnFsLg' : 'btnFsMd').classList.add('active');
+  try { localStorage.setItem('kalcopy_fs', sz); } catch (e) {}
+}
+(function initFs() {
+  try {
+    const saved = localStorage.getItem('kalcopy_fs');
+    if (saved === 'sm' || saved === 'lg') setFontSize(saved);
+  } catch (e) {}
+})();
+
+// Checklist persistence
+(function initChecklist() {
+  const list = document.getElementById('prepChecklist');
+  if (!list) return;
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem('kalcopy_chk') || '{}'); } catch (e) {}
+  list.querySelectorAll('li').forEach(li => {
+    const cb = li.querySelector('input[type="checkbox"]');
+    if (saved[cb.id]) {
+      cb.checked = true;
+      li.classList.add('checked');
+    }
+    li.addEventListener('click', (e) => {
+      if (e.target !== cb) cb.checked = !cb.checked;
+      li.classList.toggle('checked', cb.checked);
+      saved[cb.id] = cb.checked;
+      try { localStorage.setItem('kalcopy_chk', JSON.stringify(saved)); } catch (err) {}
+    });
+  });
+})();
+
+// Scroll progress + active TOC highlight
+const progressBar = document.getElementById('progressBar');
+const tocLinks = Array.from(document.querySelectorAll('.sidebar .toc-list a'));
+const sections = tocLinks
+  .map(a => document.querySelector(a.getAttribute('href')))
+  .filter(Boolean);
+
+window.addEventListener('scroll', () => {
+  const docH = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+  progressBar.style.width = pct + '%';
+
+  let current = sections[0];
+  for (const sec of sections) {
+    if (sec.getBoundingClientRect().top <= 110) current = sec;
+  }
+  if (current) {
+    const id = '#' + current.id;
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+  }
+}, { passive: true });
+</script>
+</body>
+</html>
